@@ -2428,6 +2428,21 @@ body:has(.header[data-panel='full'] .menu:popover-open) :is(main, yampi-section:
   margin-left: 2.6em;
 }
 
+@media (max-width: 699.98px) {
+  .grid[data-card='catalog'] .card:not(.card-big) .card-name {
+    min-height: 0;
+    padding-right: 0;
+  }
+
+  .grid[data-card='catalog'] .card:not(.card-big) .price {
+    position: static;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0 10px;
+    margin-top: 6px;
+  }
+}
+
 .split-grid[data-card] .card-name::before {
   content: none;
 }
@@ -4854,7 +4869,6 @@ button.gallery-main:enabled {
 .product-page[data-gallery='grid'] .gallery-thumbs button {
   width: 100%;
   opacity: 1;
-  cursor: zoom-in;
 }
 
 .product-page[data-gallery='grid'] .gallery-thumbs button:hover img {
