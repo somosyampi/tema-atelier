@@ -163,8 +163,7 @@ button {
   outline-offset: -2px;
 }
 
-.sr-only,
-.tabs > section > h2 {
+.sr-only {
   position: absolute;
   /* Sem isto, o texto oculto baixaria a fonte de títulos. */
   font: 400 16px var(--body);
@@ -203,7 +202,6 @@ button {
 .customizations summary,
 .customizations legend,
 .accordion h2,
-.tabs > label,
 .byline strong,
 .footer h2,
 .footer-bottom,
@@ -4563,52 +4561,8 @@ button.gallery-main:enabled {
   }
 }
 
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 40px;
-}
-
-.tabs > input {
-  position: absolute;
-  opacity: 0;
-}
-
-/* `position`: sem isto, o traço da aba ativa ficaria sob a linha do painel. */
-.tabs > label {
-  position: relative;
-  padding-bottom: 18px;
-  border-bottom: 1px solid transparent;
-  color: var(--muted);
-  cursor: pointer;
-}
-
-.tabs > label span {
-  margin-left: 4px;
-  font-size: 10px;
-  vertical-align: top;
-}
-
-.tabs > input:checked + label {
-  border-color: var(--ink);
-  color: var(--ink);
-}
-
-.tabs > input:focus-visible + label {
-  outline: 2px solid var(--ink);
-  outline-offset: 3px;
-}
-
-.tabs > section {
-  flex: 0 0 100%;
-  margin-top: -1px;
-  padding-top: clamp(28px, 4vw, 48px);
-  border-top: 1px solid var(--line);
-}
-
-.tab-reviews:not(:checked) ~ .reviews,
-.tab-questions:not(:checked) ~ .questions {
-  display: none;
+.feedback > section + section {
+  margin-top: var(--section);
 }
 
 .reviews-summary {
