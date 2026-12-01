@@ -34,10 +34,10 @@
         { "id": "text", "type": "textarea", "label": "Texto" }
       ],
       "default": [
-        { "icon": "shipment", "title": "Entrega para todo o Brasil", "text": "Embalagem de presente em todos os pedidos." },
-        { "icon": "refresh", "title": "Primeira troca grátis", "text": "Em até 30 dias, sem perguntas." },
-        { "icon": "credit-card", "title": "Até 10x sem juros", "text": "Ou com desconto no Pix." },
-        { "icon": "support", "title": "Atendimento pessoal", "text": "Fale com o ateliê pelo WhatsApp." }
+        { "icon": "shipment", "title": "Envio para a sua casa", "text": "Prazo e frete calculados pelo CEP, no checkout." },
+        { "icon": "refresh", "title": "Trocas e devoluções", "text": "As condições ficam na página de atendimento." },
+        { "icon": "lock", "title": "Compra segura", "text": "Checkout protegido do começo ao fim." },
+        { "icon": "support", "title": "Atendimento", "text": "Fale com a gente quando precisar." }
       ]
     },
     {

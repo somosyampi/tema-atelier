@@ -4,7 +4,7 @@
   "pages": ["home", "product", "listing", "search", "page"],
   "groups": ["header", "footer"],
   "settings": [
-    { "id": "items", "type": "textarea", "label": "Frases", "default": "Nova coleção\nAlfaiataria sob medida\nCouro legítimo\nFeito à mão\nEdição limitada", "help": "Uma frase por linha." },
+    { "id": "items", "type": "textarea", "label": "Frases", "default": "Nova coleção\nPeças atemporais\nCortes precisos\nEssenciais da estação", "help": "Uma frase por linha." },
     { "id": "link", "type": "url", "label": "Link", "help": "Vazio, a faixa não leva a lugar nenhum." },
     {
       "id": "separator",

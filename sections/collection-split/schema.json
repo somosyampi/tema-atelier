@@ -5,8 +5,8 @@
   "settings": [
     { "id": "banners", "type": "banners", "label": "Imagem", "max": 1, "group": "Conteúdo" },
     { "id": "kicker", "type": "text", "label": "Sobretítulo", "group": "Conteúdo", "default": "Coleção em destaque" },
-    { "id": "title", "type": "textarea", "label": "Título", "group": "Conteúdo", "default": "Inverno\nem couro", "help": "Cada linha do texto é uma linha do título." },
-    { "id": "text", "type": "textarea", "label": "Texto", "group": "Conteúdo", "default": "Peças de couro legítimo com acabamento à mão, em tons que combinam entre si." },
+    { "id": "title", "type": "textarea", "label": "Título", "group": "Conteúdo", "default": "Essenciais\nda estação", "help": "Cada linha do texto é uma linha do título." },
+    { "id": "text", "type": "textarea", "label": "Texto", "group": "Conteúdo", "default": "Peças pensadas para combinar entre si, do dia à noite." },
     { "id": "collection", "type": "collection", "label": "Coleção", "group": "Conteúdo", "products": 3 },
     { "id": "show_products", "type": "boolean", "label": "Mostrar três peças da coleção", "group": "Conteúdo", "default": true },
     { "id": "cta_label", "type": "text", "label": "Texto do botão", "group": "Conteúdo", "default": "Ver a coleção", "help": "Vazio, o botão não aparece." },

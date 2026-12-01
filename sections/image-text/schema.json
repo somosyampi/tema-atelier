@@ -5,14 +5,14 @@
   "settings": [
     { "id": "banners", "type": "banners", "label": "Imagens", "max": 2, "group": "Conteúdo", "help": "Com duas, elas ficam em alturas diferentes." },
     { "id": "kicker", "type": "text", "label": "Sobretítulo", "group": "Conteúdo", "default": "O processo" },
-    { "id": "title", "type": "textarea", "label": "Título", "group": "Conteúdo", "default": "Feito à mão,\nponto por ponto", "help": "Cada linha do texto é uma linha do título." },
+    { "id": "title", "type": "textarea", "label": "Título", "group": "Conteúdo", "default": "Do desenho\nà peça pronta", "help": "Cada linha do texto é uma linha do título." },
     {
       "id": "text",
       "type": "richtext",
       "label": "Texto",
       "group": "Conteúdo",
       "default": [
-        { "type": "paragraph", "children": [{ "text": "Cada peça passa pelas mãos de quem conhece o ofício: o corte do couro, a costura e o acabamento levam o tempo que precisam levar." }] }
+        { "type": "paragraph", "children": [{ "text": "Conte como as peças nascem: o desenho, a escolha da matéria-prima e o cuidado com o acabamento." }] }
       ]
     },
     { "id": "cta_label", "type": "text", "label": "Texto do botão", "group": "Conteúdo", "help": "Vazio, o botão não aparece." },
