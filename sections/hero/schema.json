@@ -1,0 +1,70 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": ["home"],
+  "limit": 1,
+  "settings": [
+    { "id": "banners", "type": "banners", "label": "Banners", "max": 6, "group": "Imagens", "help": "Com mais de um, os banners passam de lado. Sem banner, o título aparece sozinho, em letras grandes." },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        { "value": "split", "label": "Dividido: texto e imagem" },
+        { "value": "full", "label": "Imagem inteira, texto por cima" },
+        { "value": "framed", "label": "Moldura, com margens" }
+      ],
+      "default": "split"
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "screen", "label": "Tela cheia" },
+        { "value": "tall", "label": "Alta" },
+        { "value": "natural", "label": "Da imagem" }
+      ],
+      "default": "screen"
+    },
+    { "id": "flip", "type": "boolean", "label": "Imagem à esquerda", "group": "Layout", "default": false, "visible_if": { "layout": "split" } },
+    {
+      "id": "position",
+      "type": "select",
+      "label": "Posição do texto",
+      "group": "Layout",
+      "options": [
+        { "value": "bottom-left", "label": "Embaixo, à esquerda" },
+        { "value": "bottom-center", "label": "Embaixo, no centro" },
+        { "value": "center", "label": "No centro" },
+        { "value": "top-left", "label": "Em cima, à esquerda" }
+      ],
+      "default": "bottom-left",
+      "visible_if": { "layout": ["full", "framed"] }
+    },
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "group": "Texto", "default": "Nova coleção" },
+    { "id": "title", "type": "textarea", "label": "Título", "group": "Texto", "default": "O essencial,\nsob medida", "help": "Cada linha do texto é uma linha do título. Vazio, o banner aparece sem texto, como foi desenhado." },
+    { "id": "text", "type": "textarea", "label": "Texto", "group": "Texto", "default": "Peças pensadas para durar além da estação, em cortes que atravessam o tempo." },
+    { "id": "cta_label", "type": "text", "label": "Texto do botão", "group": "Texto", "default": "Ver a coleção", "help": "Vazio, o botão não aparece." },
+    { "id": "cta_link", "type": "url", "label": "Link do botão", "group": "Texto", "default": "/" },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho do título",
+      "group": "Texto",
+      "display": "buttons",
+      "options": [
+        { "value": "m", "label": "Médio" },
+        { "value": "l", "label": "Grande" },
+        { "value": "xl", "label": "Enorme" }
+      ],
+      "default": "l"
+    },
+    { "id": "text_color", "type": "color", "label": "Cor do texto", "group": "Cores", "help": "Vazio: branco sobre a imagem e a cor do texto da loja no layout dividido." },
+    { "id": "background", "type": "color", "label": "Cor de fundo", "group": "Cores", "help": "Atrás do texto no layout dividido e do título sem banner." },
+    { "id": "overlay", "type": "number", "label": "Escurecer a imagem (%)", "group": "Cores", "min": 0, "max": 80, "step": 5, "default": 25, "visible_if": { "layout": ["full", "framed"] } }
+  ]
+}

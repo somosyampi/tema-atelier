@@ -1,0 +1,30 @@
+{
+  "name": "Coleção em destaque",
+  "icon": "image-banner-marketing",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "banners", "type": "banners", "label": "Imagem", "max": 1, "group": "Conteúdo" },
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "group": "Conteúdo", "default": "Coleção em destaque" },
+    { "id": "title", "type": "textarea", "label": "Título", "group": "Conteúdo", "default": "Essenciais\nda estação", "help": "Cada linha do texto é uma linha do título." },
+    { "id": "text", "type": "textarea", "label": "Texto", "group": "Conteúdo", "default": "Peças pensadas para combinar entre si, do dia à noite." },
+    { "id": "collection", "type": "collection", "label": "Coleção", "group": "Conteúdo", "products": 3 },
+    { "id": "show_products", "type": "boolean", "label": "Mostrar três peças da coleção", "group": "Conteúdo", "default": true },
+    { "id": "cta_label", "type": "text", "label": "Texto do botão", "group": "Conteúdo", "default": "Ver a coleção", "help": "Vazio, o botão não aparece." },
+    { "id": "cta_link", "type": "url", "label": "Link do botão", "group": "Conteúdo", "help": "Vazio, leva à coleção escolhida." },
+    { "id": "flip", "type": "boolean", "label": "Imagem à direita", "group": "Layout", "default": false },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Divisão",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "half", "label": "Metade" },
+        { "value": "wide", "label": "Imagem maior" }
+      ],
+      "default": "wide"
+    },
+    { "id": "background", "type": "color", "label": "Cor de fundo", "group": "Cores", "help": "Vazio, vale a cor de superfície." },
+    { "id": "color", "type": "color", "label": "Cor do texto", "group": "Cores" }
+  ]
+}

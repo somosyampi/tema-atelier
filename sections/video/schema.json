@@ -1,0 +1,21 @@
+{
+  "name": "Vídeo",
+  "icon": "youtube",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Bastidores" },
+    { "id": "title", "type": "text", "label": "Título", "default": "Dentro do ateliê" },
+    { "id": "url", "type": "url", "label": "Link do vídeo no YouTube" },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura",
+      "display": "buttons",
+      "options": [
+        { "value": "contained", "label": "Na largura do conteúdo" },
+        { "value": "full", "label": "Tela toda" }
+      ],
+      "default": "contained"
+    }
+  ]
+}

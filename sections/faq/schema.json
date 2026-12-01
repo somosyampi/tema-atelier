@@ -1,0 +1,51 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Atendimento" },
+    { "id": "title", "type": "textarea", "label": "Título", "default": "Perguntas\nfrequentes" },
+    { "id": "text", "type": "textarea", "label": "Texto", "default": "Não achou o que procurava? Fale com a gente." },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "max": 20,
+      "fields": [
+        { "id": "question", "type": "text", "label": "Pergunta" },
+        { "id": "answer", "type": "richtext", "label": "Resposta" }
+      ],
+      "default": [
+        {
+          "question": "Qual é o prazo de entrega?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "O prazo e o valor do frete aparecem no checkout, calculados a partir do seu CEP." }] }]
+        },
+        {
+          "question": "Como funcionam as trocas?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "As condições de troca e devolução estão na nossa página de trocas. Se tiver dúvida, fale com a gente." }] }]
+        },
+        {
+          "question": "Como cuidar da minha peça?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "Siga as instruções da etiqueta e guarde a peça limpa, longe do sol e da umidade." }] }]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "As formas de pagamento aceitas aparecem no checkout, antes de você finalizar o pedido." }] }]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "side", "label": "Título ao lado" },
+        { "value": "center", "label": "Centralizado" }
+      ],
+      "default": "side"
+    },
+    { "id": "single", "type": "boolean", "label": "Uma resposta aberta por vez", "default": true },
+    { "id": "open_first", "type": "boolean", "label": "A primeira já aberta", "default": false }
+  ]
+}

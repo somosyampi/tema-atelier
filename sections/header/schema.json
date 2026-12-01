@@ -1,0 +1,16 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": ["header"],
+  "static": true,
+  "settings": [
+    { "id": "border", "type": "boolean", "label": "Linha embaixo", "group": "Layout", "default": true },
+    { "id": "promotions", "type": "boolean", "label": "Promoções no menu", "group": "Menu", "default": true },
+    { "id": "pages", "type": "boolean", "label": "Páginas de atendimento no menu", "group": "Menu", "default": true, "help": "Na gaveta e na tela inteira." },
+    { "id": "search_title", "type": "text", "label": "Título da busca", "group": "Busca", "default": "O que você procura?" },
+    { "id": "search_placeholder", "type": "text", "label": "Texto do campo", "group": "Busca", "default": "Bolsas, couro, sapatos…" },
+    { "id": "search_complete", "type": "boolean", "label": "Sugestões enquanto digita", "group": "Busca", "default": true },
+    { "id": "search_popular", "type": "boolean", "label": "Mais buscados ao clicar no campo", "group": "Busca", "default": true }
+  ]
+}

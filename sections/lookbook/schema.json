@@ -1,0 +1,27 @@
+{
+  "name": "Lookbook: compre o look",
+  "icon": "shirts-plus",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Lookbook" },
+    { "id": "title", "type": "textarea", "label": "Título", "default": "Compre\no look" },
+    { "id": "text", "type": "textarea", "label": "Texto", "default": "As peças da foto, prontas para levar." },
+    { "id": "banners", "type": "banners", "label": "Foto do look", "max": 1 },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Peças do look",
+      "max": 6,
+      "fields": [
+        { "id": "product", "type": "product", "label": "Produto" },
+        { "id": "x", "type": "number", "label": "Marcador: distância da esquerda (%)", "min": 0, "max": 100, "step": 1, "default": 50 },
+        { "id": "y", "type": "number", "label": "Marcador: distância do topo (%)", "min": 0, "max": 100, "step": 1, "default": 50 }
+      ]
+    },
+    { "id": "dots", "type": "boolean", "label": "Marcadores numerados sobre a foto", "default": true },
+    { "id": "flip", "type": "boolean", "label": "Foto à direita", "default": false },
+    { "id": "cta_label", "type": "text", "label": "Texto do botão", "help": "Vazio, o botão não aparece." },
+    { "id": "cta_link", "type": "url", "label": "Link do botão", "default": "/" },
+    { "id": "background", "type": "color", "label": "Cor de fundo" }
+  ]
+}
