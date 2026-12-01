@@ -17,7 +17,7 @@
       "Lookbook com compre o look e as peças numeradas sobre a foto",
       "Mosaico editorial, manifesto e faixa da coleção em movimento",
       "Vitrine em grade editorial, com peças maiores no ritmo da página",
-      "Três estilos prontos: Branco, Preto e Off-white",
+      "Três estilos prontos: Branco, Preto e Off-white, cada um com o seu layout",
       "Cores, fontes, botões e cards ajustáveis no editor, sem código",
       "Página de produto com variações, parcelas, Pix e compre junto",
       "Leve no celular: fontes do próprio tema e JavaScript só onde precisa"
@@ -27,12 +27,12 @@
     ],
     "demo": "https://tema-atelier.yampi-store.com",
     "images": [
-      { "src": "catalogo/inicio-computador.webp", "alt": "Página inicial no computador, com o banner dividido entre o título e a foto" },
-      { "src": "catalogo/inicio-celular.webp", "alt": "Página inicial no celular" },
-      { "src": "catalogo/produto-computador.webp", "alt": "Página de produto no computador, com as miniaturas ao lado da foto" },
-      { "src": "catalogo/produto-celular.webp", "alt": "Página de produto no celular, com o botão de compra fixo" },
-      { "src": "catalogo/categoria-computador.webp", "alt": "Categoria Bolsas no computador, com a grade editorial" },
-      { "src": "catalogo/categoria-celular.webp", "alt": "Categoria Bolsas no celular" }
+      { "src": "catalogo/inicio-computador.webp", "alt": "Página inicial no computador, no estilo Branco, com o banner dividido entre título e foto" },
+      { "src": "catalogo/inicio-celular.webp", "alt": "Página inicial no celular, no estilo Preto, com o cabeçalho transparente sobre o banner" },
+      { "src": "catalogo/produto-computador.webp", "alt": "Página de produto no computador, no estilo Preto, com as informações em abas" },
+      { "src": "catalogo/produto-celular.webp", "alt": "Página de produto no celular, no estilo Branco, com o botão de compra fixo" },
+      { "src": "catalogo/categoria-computador.webp", "alt": "Categoria Bolsas no computador, no estilo Off-white, com os cards de catálogo" },
+      { "src": "catalogo/categoria-celular.webp", "alt": "Categoria Bolsas no celular, no estilo Branco" }
     ]
   }
 }
