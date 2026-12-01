@@ -18,9 +18,9 @@ export default function Testimonials({ settings, preview }: Props) {
   if (!reviews.length) return null
 
   return (
-    <section className="testimonials" data-layout={settings.layout} style={{ '--visible': settings.visible } as CSSProperties}>
+    <section className="testimonials" aria-label={settings.title || 'Depoimentos'} data-layout={settings.layout} style={{ '--visible': settings.visible } as CSSProperties}>
       <Head kicker={settings.kicker} title={settings.title} />
-      <ul tabIndex={0} role="region" aria-label={settings.title || 'Depoimentos'}>
+      <ul tabIndex={0}>
         {reviews.map((review) => (
           <li key={review.id} className="testimonial">
             <blockquote>{review.message}</blockquote>

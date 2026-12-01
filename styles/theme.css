@@ -646,6 +646,11 @@ body:not(:has(.home)) .notice[data-only-home] {
   background: rgb(10 10 10 / 0.42);
 }
 
+/* O popover não deixa a página inerte: sob o menu de tela inteira, ela some também para o teclado e o leitor de tela. */
+body:has(.header[data-menu='full'] .menu:popover-open) :is(main, yampi-section:not([data-type='header']), .cookie-notice, .skip, .header-bar > :not(.menu)) {
+  visibility: hidden;
+}
+
 /* Sem Popover API (iOS 16, Firefox < 125), as gavetas ficariam abertas sobre a página. */
 @supports not selector(:popover-open) {
   .menu,
@@ -1267,8 +1272,9 @@ body:not(:has(.home)) .notice[data-only-home] {
 .alert {
   margin-top: 12px;
   padding: 12px 14px;
-  background: color-mix(in srgb, #b3261e 10%, var(--bg));
-  color: #9b211a;
+  background: color-mix(in srgb, #c0392b 12%, var(--bg));
+  box-shadow: inset 3px 0 #c0392b;
+  color: var(--ink);
   font-size: 13px;
 }
 
@@ -1634,8 +1640,7 @@ body:not(:has(.home)) .notice[data-only-home] {
   animation-direction: reverse;
 }
 
-.marquee:is(:hover, :focus-within) .marquee-group,
-.marquee:has(.marquee-pause input:checked) .marquee-group {
+.marquee:has(.marquee-track:hover, > a:focus-visible, .marquee-pause input:checked) .marquee-group {
   animation-play-state: paused;
 }
 

@@ -8,9 +8,9 @@ export default function Carousel({ settings, store, preview }: Props) {
   if (!banners.length) return null
 
   return (
-    <section className="carousel" data-width={settings.width} style={{ '--ratio': settings.ratio } as CSSProperties}>
+    <section className="carousel" aria-label={settings.title || 'Carrossel de imagens'} data-width={settings.width} style={{ '--ratio': settings.ratio } as CSSProperties}>
       <Head kicker={settings.kicker} title={settings.title} />
-      <ul className="carousel-track" role="region" aria-label={settings.title || 'Carrossel de imagens'} tabIndex={0}>
+      <ul className="carousel-track" tabIndex={0}>
         {banners.map((banner, index) => (
           <li key={banner.id}>
             <figure>
