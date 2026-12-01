@@ -6,7 +6,7 @@ import { Page, PageSections } from './page'
 
 const css = fonts + theme
 
-const PRELOAD = '</_yampi/tema/fonts/78eb2d37ccba2007-s.p.00r2o6pv87vbs.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin'
+const PRELOAD = '</_yampi/tema/fonts/dm-serif-display-v17-latin.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin'
 
 export default {
   async fetch(request) {
