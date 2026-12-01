@@ -46,8 +46,11 @@ arquivo, como trabalhar no tema.
    que o editor troca ao vivo; o `theme.css` traz o mesmo valor padrão. Os títulos usam a escala `--t-*`, que já
    multiplica pelo tamanho escolhido; o espaço entre as seções é `--section`. Variação de uma seção vai em
    atributo `data-*` no elemento dela, e cor da seção, em variável no `style`, vazia quando o lojista não escolhe.
-9. **Mudou a fonte padrão dos títulos?** Troque também o arquivo do `preload` em `src/index.tsx`.
-10. **Movimento é opcional.** Toda animação respeita `prefers-reduced-motion`, e as que dependem da rolagem
+9. **Estilo que vale na loja toda mora nas configurações globais.** Cabeçalho, sacola, rodapé, card, galeria,
+   informações do produto e filtros são `select` do `settings_schema.json`: as seções leem `model.settings` e
+   põem a escolha num atributo `data-*`, que o CSS desenha. Os presets combinam esses estilos.
+10. **Mudou a fonte padrão dos títulos?** Troque também o arquivo do `preload` em `src/index.tsx`.
+11. **Movimento é opcional.** Toda animação respeita `prefers-reduced-motion`, e as que dependem da rolagem
     seguem também a configuração `motion`.
 
 ## Antes de dar por pronto

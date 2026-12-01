@@ -20,16 +20,26 @@ $ yampi theme push -m "Troca o título do banner"
   em movimento (parada para quem pede menos movimento).
 - **Seções de sempre:** banner principal (dividido, imagem inteira, moldura ou só tipografia), banners
   promocionais, carrossel de imagens, vitrine de coleção, produtos em destaque, lista de categorias (índice
-  tipográfico ou grade), imagem com texto, texto, depoimentos, perguntas frequentes, benefícios e vídeo.
-- **Cabeçalho:** logo à esquerda ou no centro; menu na barra (com submenu largo), em gaveta ou em tela inteira;
-  busca e sacola em ícones ou em palavras.
-- **Vitrine e produto:** grade editorial com peças maiores no ritmo da página, filtros num painel ou na lateral,
-  ordenação num menu curto, galeria com miniaturas ao lado e informações fixas na rolagem.
+  tipográfico, grade ou carrossel), imagem com texto, texto, depoimentos, perguntas frequentes, benefícios e vídeo.
+- **Estilos para escolher nas configurações do tema:**
+  - cabeçalho: logo à esquerda com o menu na linha, logo no centro com o menu embaixo, ou mínimo, com o menu
+    na gaveta; fixo ao rolar e transparente sobre o banner principal; menu do celular em gaveta ou em tela
+    inteira; busca e sacola em palavras ou ícones;
+  - sacola: lateral, central ou flutuante sob o botão;
+  - rodapé: editorial, com a frase da marca; centralizado e enxuto; ou em colunas iguais;
+  - card de produto: minimalista, com as informações sobre a foto no hover, ou de catálogo, numerado;
+  - página de produto: galeria com miniaturas ao lado, embaixo ou em grade, e as informações em acordeão ou
+    em abas;
+  - vitrine e busca: filtros num painel, na lateral ou numa barra no topo; grade editorial ou regular.
 - **Configurações:** cores de fundo, superfície, texto, acento, botões, selo de promoção, cabeçalho, rodapé e
   barra de aviso; fontes, escala, peso, largura e caixa dos títulos; largura do conteúdo, espaço entre as seções,
-  cantos e o estilo do card de produto (formato, segunda foto ao passar o mouse, selos e compra rápida).
-- **Presets:** Branco (galeria, serifa de alto contraste), Preto (noturno, Italiana em caixa alta) e Off-white
-  (tons de couro, Archivo estreita e botões arredondados).
+  cantos e o card de produto (formato, segunda foto ao passar o mouse, selos e compra rápida).
+- **Presets**, cada um com o seu conjunto de estilos:
+  - Branco: galeria, serifa de alto contraste, menu na linha e sacola lateral;
+  - Preto: noturno, com a Italiana em caixa alta, cabeçalho centralizado e transparente sobre o banner, sacola
+    central, galeria em grade e informações em abas;
+  - Off-white: tons de couro, Archivo estreita, botões arredondados, cabeçalho mínimo, cards de catálogo e
+    filtros na lateral.
 
 ## Fontes
 
