@@ -38,6 +38,18 @@
     "spacing": 1.4,
     "card_ratio": "4 / 5",
     "card_fit": "contain",
-    "card_align": "center"
+    "card_align": "center",
+    "header_layout": "minimal",
+    "menu_panel": "drawer",
+    "header_actions": "words",
+    "header_sticky": true,
+    "header_transparent": false,
+    "cart_layout": "dropdown",
+    "footer_layout": "columns",
+    "card_style": "catalog",
+    "product_gallery": "bottom",
+    "product_info": "accordion",
+    "listing_filters": "sidebar",
+    "listing_grid": "editorial"
   }
 }
