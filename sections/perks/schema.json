@@ -1,160 +1,59 @@
 {
   "name": "Benefícios",
   "icon": "medal",
-  "pages": [
-    "home",
-    "product",
-    "listing",
-    "search",
-    "page"
-  ],
-  "groups": [
-    "footer"
-  ],
+  "pages": ["home", "product", "listing", "search", "page"],
+  "groups": ["footer"],
   "settings": [
     {
       "id": "items",
       "type": "list",
       "label": "Itens",
-      "max": 12,
+      "max": 8,
       "fields": [
         {
           "id": "icon",
           "type": "select",
           "label": "Ícone",
+          "display": "images",
           "options": [
-            {
-              "value": "money",
-              "label": "Desconto / Preço",
-              "image": "/icons/money.svg"
-            },
-            {
-              "value": "star-rating",
-              "label": "Favorito / Qualidade",
-              "image": "/icons/star-rating.svg"
-            },
-            {
-              "value": "shipment",
-              "label": "Frete / Entrega",
-              "image": "/icons/shipment.svg"
-            },
-            {
-              "value": "billet",
-              "label": "Pagamento boleto",
-              "image": "/icons/billet.svg"
-            },
-            {
-              "value": "credit-card",
-              "label": "Pagamento cartão",
-              "image": "/icons/credit-card.svg"
-            },
-            {
-              "value": "pix",
-              "label": "Pagamento pix",
-              "image": "/icons/pix.svg"
-            },
-            {
-              "value": "clock",
-              "label": "Prazo / Tempo",
-              "image": "/icons/clock.svg"
-            },
-            {
-              "value": "gift",
-              "label": "Presente / Brinde",
-              "image": "/icons/gift.svg"
-            },
-            {
-              "value": "package",
-              "label": "Produto / Embalagem",
-              "image": "/icons/package.svg"
-            },
-            {
-              "value": "lock",
-              "label": "Segurança",
-              "image": "/icons/lock.svg"
-            },
-            {
-              "value": "support",
-              "label": "Suporte / Atendimento",
-              "image": "/icons/support.svg"
-            },
-            {
-              "value": "refresh",
-              "label": "Troca / Devolução",
-              "image": "/icons/refresh.svg"
-            }
-          ],
-          "display": "images"
+            { "value": "money", "label": "Desconto / Preço", "image": "/icons/money.svg" },
+            { "value": "star-rating", "label": "Favorito / Qualidade", "image": "/icons/star-rating.svg" },
+            { "value": "shipment", "label": "Frete / Entrega", "image": "/icons/shipment.svg" },
+            { "value": "billet", "label": "Pagamento boleto", "image": "/icons/billet.svg" },
+            { "value": "credit-card", "label": "Pagamento cartão", "image": "/icons/credit-card.svg" },
+            { "value": "pix", "label": "Pagamento pix", "image": "/icons/pix.svg" },
+            { "value": "clock", "label": "Prazo / Tempo", "image": "/icons/clock.svg" },
+            { "value": "gift", "label": "Presente / Brinde", "image": "/icons/gift.svg" },
+            { "value": "package", "label": "Produto / Embalagem", "image": "/icons/package.svg" },
+            { "value": "lock", "label": "Segurança", "image": "/icons/lock.svg" },
+            { "value": "support", "label": "Suporte / Atendimento", "image": "/icons/support.svg" },
+            { "value": "refresh", "label": "Troca / Devolução", "image": "/icons/refresh.svg" }
+          ]
         },
-        {
-          "id": "text",
-          "type": "richtext",
-          "label": "Texto"
-        }
+        { "id": "title", "type": "text", "label": "Título" },
+        { "id": "text", "type": "textarea", "label": "Texto" }
       ],
       "default": [
-        {
-          "icon": "shipment",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Envio rápido e garantido",
-                  "bold": true
-                },
-                {
-                  "text": ", para todo Brasil"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "icon": "credit-card",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Parcele suas compras",
-                  "bold": true
-                },
-                {
-                  "text": " com cartão de crédito"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "icon": "lock",
-          "text": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Loja confiável",
-                  "bold": true
-                },
-                {
-                  "text": " com tecnologia segura"
-                }
-              ]
-            }
-          ]
-        }
+        { "icon": "shipment", "title": "Entrega para todo o Brasil", "text": "Embalagem de presente em todos os pedidos." },
+        { "icon": "refresh", "title": "Primeira troca grátis", "text": "Em até 30 dias, sem perguntas." },
+        { "icon": "credit-card", "title": "Até 10x sem juros", "text": "Ou com desconto no Pix." },
+        { "icon": "support", "title": "Atendimento pessoal", "text": "Fale com o ateliê pelo WhatsApp." }
       ]
     },
     {
-      "id": "icon_color",
-      "type": "color",
-      "label": "Cor dos ícones"
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "columns", "label": "Colunas" },
+        { "value": "row", "label": "Faixa compacta" }
+      ],
+      "default": "columns"
     },
-    {
-      "id": "text_color",
-      "type": "color",
-      "label": "Cor do texto"
-    }
+    { "id": "icons", "type": "boolean", "label": "Mostrar os ícones", "default": true },
+    { "id": "background", "type": "color", "label": "Cor de fundo" },
+    { "id": "color", "type": "color", "label": "Cor do texto" },
+    { "id": "icon_color", "type": "color", "label": "Cor dos ícones" }
   ]
 }

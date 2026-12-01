@@ -1,9 +1,7 @@
 {
   "name": "Vitrine",
   "icon": "collections-grid",
-  "pages": [
-    "listing"
-  ],
+  "pages": ["listing"],
   "static": true,
   "settings": [
     {
@@ -13,59 +11,27 @@
       "group": "Topo",
       "display": "buttons",
       "options": [
-        {
-          "value": "left",
-          "label": "Esquerda"
-        },
-        {
-          "value": "center",
-          "label": "Centro"
-        }
+        { "value": "left", "label": "Esquerda" },
+        { "value": "center", "label": "Centro" }
       ],
-      "default": "center"
+      "default": "left"
     },
+    { "id": "show_breadcrumbs", "type": "boolean", "label": "Trilha de navegação", "group": "Topo", "default": true },
+    { "id": "show_count", "type": "boolean", "label": "Quantidade de peças", "group": "Topo", "default": true },
+    { "id": "show_subcategories", "type": "boolean", "label": "Atalhos para as subcategorias", "group": "Topo", "default": true, "help": "Nas páginas de categoria que têm subcategorias." },
     {
-      "id": "show_breadcrumbs",
-      "type": "boolean",
-      "label": "Trilha de navegação",
-      "group": "Topo",
-      "default": true
-    },
-    {
-      "id": "show_count",
-      "type": "boolean",
-      "label": "Quantidade de produtos",
-      "group": "Topo",
-      "default": true
-    },
-    {
-      "id": "show_subcategories",
-      "type": "boolean",
-      "label": "Atalhos para as subcategorias",
-      "group": "Topo",
-      "default": true,
-      "help": "Nas páginas de categoria que têm subcategorias."
-    },
-    {
-      "id": "columns",
-      "type": "number",
-      "label": "Produtos por linha no computador",
+      "id": "layout",
+      "type": "select",
+      "label": "Grade",
       "group": "Produtos",
-      "min": 2,
-      "max": 5,
-      "step": 1,
-      "default": 3
+      "options": [
+        { "value": "editorial", "label": "Editorial: algumas peças maiores" },
+        { "value": "grid", "label": "Regular: todas do mesmo tamanho" }
+      ],
+      "default": "editorial"
     },
-    {
-      "id": "columns_mobile",
-      "type": "number",
-      "label": "Produtos por linha no celular",
-      "group": "Produtos",
-      "min": 1,
-      "max": 2,
-      "step": 1,
-      "default": 2
-    },
+    { "id": "columns", "type": "number", "label": "Peças por linha no computador", "group": "Produtos", "min": 2, "max": 5, "step": 1, "default": 4 },
+    { "id": "columns_mobile", "type": "number", "label": "Peças por linha no celular", "group": "Produtos", "min": 1, "max": 2, "step": 1, "default": 2 },
     {
       "id": "filters",
       "type": "select",
@@ -73,64 +39,18 @@
       "group": "Filtros",
       "display": "buttons",
       "options": [
-        {
-          "value": "sidebar",
-          "label": "Na lateral"
-        },
-        {
-          "value": "drawer",
-          "label": "Num painel"
-        },
-        {
-          "value": "hidden",
-          "label": "Esconder"
-        }
+        { "value": "drawer", "label": "Num painel" },
+        { "value": "sidebar", "label": "Na lateral" },
+        { "value": "hidden", "label": "Esconder" }
       ],
-      "default": "sidebar",
+      "default": "drawer",
       "help": "No celular, os filtros abrem sempre num painel."
     },
-    {
-      "id": "sort_best_sellers",
-      "type": "boolean",
-      "label": "Mais vendidos",
-      "group": "Ordenações",
-      "default": true
-    },
-    {
-      "id": "sort_newest",
-      "type": "boolean",
-      "label": "Novidades",
-      "group": "Ordenações",
-      "default": true
-    },
-    {
-      "id": "sort_rating",
-      "type": "boolean",
-      "label": "Melhor avaliação",
-      "group": "Ordenações",
-      "default": true
-    },
-    {
-      "id": "sort_lowest_price",
-      "type": "boolean",
-      "label": "Menor preço",
-      "group": "Ordenações",
-      "default": true
-    },
-    {
-      "id": "sort_highest_price",
-      "type": "boolean",
-      "label": "Maior preço",
-      "group": "Ordenações",
-      "default": true
-    },
-    {
-      "id": "show_description",
-      "type": "boolean",
-      "label": "Descrição da categoria ou coleção",
-      "group": "Descrição",
-      "default": true,
-      "help": "No fim da primeira página."
-    }
+    { "id": "sort_best_sellers", "type": "boolean", "label": "Mais vendidos", "group": "Ordenações", "default": true },
+    { "id": "sort_newest", "type": "boolean", "label": "Novidades", "group": "Ordenações", "default": true },
+    { "id": "sort_rating", "type": "boolean", "label": "Melhor avaliação", "group": "Ordenações", "default": true },
+    { "id": "sort_lowest_price", "type": "boolean", "label": "Menor preço", "group": "Ordenações", "default": true },
+    { "id": "sort_highest_price", "type": "boolean", "label": "Maior preço", "group": "Ordenações", "default": true },
+    { "id": "show_description", "type": "boolean", "label": "Descrição da categoria ou coleção", "group": "Descrição", "default": true, "help": "No fim da primeira página." }
   ]
 }

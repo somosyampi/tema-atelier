@@ -1,0 +1,36 @@
+{
+  "name": "Carrossel de imagens",
+  "icon": "banner",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Editorial" },
+    { "id": "title", "type": "text", "label": "Título", "default": "Cenas da coleção" },
+    { "id": "banners", "type": "banners", "label": "Imagens", "max": 12, "help": "Cada banner é uma imagem; o link dele vale no clique." },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura de cada imagem",
+      "display": "buttons",
+      "options": [
+        { "value": "s", "label": "Estreita" },
+        { "value": "m", "label": "Média" },
+        { "value": "l", "label": "Larga" }
+      ],
+      "default": "m"
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato",
+      "display": "buttons",
+      "options": [
+        { "value": "3 / 4", "label": "Retrato" },
+        { "value": "4 / 5", "label": "Clássico" },
+        { "value": "1 / 1", "label": "Quadrado" },
+        { "value": "16 / 10", "label": "Paisagem" }
+      ],
+      "default": "3 / 4"
+    },
+    { "id": "captions", "type": "boolean", "label": "Nome do banner como legenda", "default": true }
+  ]
+}

@@ -1,44 +1,43 @@
 {
-  "name": "Categorias",
+  "name": "Lista de categorias",
   "icon": "grid-2-plus",
-  "pages": [
-    "home",
-    "product",
-    "listing",
-    "search",
-    "page"
-  ],
+  "pages": ["home", "product", "listing", "search", "page"],
   "settings": [
-    {
-      "id": "title",
-      "type": "text",
-      "label": "Título",
-      "default": "Compre por categoria"
-    },
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Explore" },
+    { "id": "title", "type": "text", "label": "Título", "default": "Compre por categoria" },
     {
       "id": "items",
       "type": "list",
       "label": "Categorias",
       "max": 12,
       "fields": [
-        {
-          "id": "category",
-          "type": "category",
-          "label": "Categoria"
-        },
-        {
-          "id": "image",
-          "type": "image",
-          "label": "Imagem",
-          "help": "Vazio, vale a capa da categoria."
-        }
+        { "id": "category", "type": "category", "label": "Categoria" },
+        { "id": "image", "type": "image", "label": "Imagem", "help": "Vazio, vale a capa da categoria." }
       ]
     },
     {
-      "id": "names",
-      "type": "boolean",
-      "label": "Mostrar os nomes",
-      "default": true
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        { "value": "index", "label": "Índice: nomes grandes, foto ao passar o mouse" },
+        { "value": "grid", "label": "Grade de fotos" }
+      ],
+      "default": "index"
+    },
+    { "id": "columns", "type": "number", "label": "Categorias por linha na grade", "min": 2, "max": 6, "step": 1, "default": 4, "visible_if": { "layout": "grid" } },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato da foto",
+      "display": "buttons",
+      "options": [
+        { "value": "3 / 4", "label": "Retrato" },
+        { "value": "1 / 1", "label": "Quadrado" },
+        { "value": "4 / 3", "label": "Paisagem" }
+      ],
+      "default": "3 / 4",
+      "visible_if": { "layout": "grid" }
     }
   ]
 }

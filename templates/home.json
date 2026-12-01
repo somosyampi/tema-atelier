@@ -1,20 +1,13 @@
 {
   "sections": [
-    {
-      "id": "hero",
-      "type": "hero"
-    },
-    {
-      "id": "shelf",
-      "type": "shelf"
-    },
-    {
-      "id": "story",
-      "type": "story"
-    },
-    {
-      "id": "perks",
-      "type": "perks"
-    }
+    { "id": "hero", "type": "hero" },
+    { "id": "faixa", "type": "marquee" },
+    { "id": "colecao", "type": "collection-split" },
+    { "id": "vitrine", "type": "shelf" },
+    { "id": "mosaico", "type": "mosaic" },
+    { "id": "manifesto", "type": "manifesto" },
+    { "id": "lookbook", "type": "lookbook" },
+    { "id": "categorias", "type": "categories" },
+    { "id": "beneficios", "type": "perks" }
   ]
 }

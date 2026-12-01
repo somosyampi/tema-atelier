@@ -1,39 +1,42 @@
 import { https } from '@yampi/store-components/lib/home'
 import type { CategoryValue, Store } from '@yampi/storefront-core/model'
-import { EXAMPLE_IMAGE, type Props } from '../../src/shared'
+import type { CSSProperties } from 'react'
+import { EXAMPLE_IMAGE, Head, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'
 
-const EXAMPLES = [1, 2, 3, 4].map((id) => ({ id: -id, name: 'Categoria', href: '/', cover: EXAMPLE_IMAGE }))
+const EXAMPLES = ['Bolsas', 'Sapatos', 'Acessórios', 'Alfaiataria'].map((name, index) => ({ id: -index - 1, name, href: '/', cover: EXAMPLE_IMAGE }))
 
 function tiles(store: Store, items: { category: CategoryValue | null; image: { url: string } | null }[]) {
   const covers = new Map(store.categories.flatMap((category) => [category, ...(category.children?.data ?? [])]).map((category) => [category.id, category.category_cover]))
   return items.flatMap(({ category, image }) => {
     if (!category) return []
     const cover = image?.url ?? covers.get(category.id)
-    return [{ id: category.id, name: category.name, href: `/${category.slug}`, cover: cover ? https(cover) : null }]
+    return [{ id: category.id, name: category.name, href: `/categoria/${category.slug}`, cover: cover ? https(cover) : null }]
   })
 }
 
 export default function Categories({ settings, store, preview }: Props) {
   const found = tiles(store, settings.items)
   const categories = found.length || !preview ? found : EXAMPLES
-  const { title, names = true } = settings
   if (!categories.length) return null
+  const index = settings.layout === 'index'
+  const sizes = index ? '(min-width: 900px) 22vw, 30vw' : `(min-width: 900px) ${Math.round(92 / settings.columns)}vw, 46vw`
 
   return (
-    <section className="categories">
-      {title && <h2>{title}</h2>}
-      <ul>
-        {categories.map((category) => (
+    <section className="categories" data-layout={settings.layout} style={{ '--columns': settings.columns, '--ratio': settings.ratio } as CSSProperties}>
+      <Head kicker={settings.kicker} title={settings.title} />
+      <ol>
+        {categories.map((category, position) => (
           <li key={category.id}>
             <Link href={category.href}>
-              <span className="category-cover">{category.cover && <Image src={category.cover} alt="" fill sizes="(min-width: 900px) 16vw, 40vw" />}</span>
-              <span className={names || !category.cover ? 'category-name' : 'sr-only'}>{category.name}</span>
+              <span className="category-cover">{category.cover && <Image src={category.cover} alt="" fill sizes={sizes} />}</span>
+              {index && <span className="category-number">{String(position + 1).padStart(2, '0')}</span>}
+              <span className="category-name">{category.name}</span>
             </Link>
           </li>
         ))}
-      </ul>
+      </ol>
     </section>
   )
 }

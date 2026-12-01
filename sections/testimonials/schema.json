@@ -1,34 +1,21 @@
 {
   "name": "Depoimentos",
   "icon": "stars",
-  "pages": [
-    "home",
-    "product",
-    "listing",
-    "search",
-    "page"
-  ],
+  "pages": ["home", "product", "listing", "search", "page"],
   "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Quem veste" },
+    { "id": "title", "type": "text", "label": "Título", "default": "Palavras de quem comprou" },
+    { "id": "reviews", "type": "reviews", "label": "Avaliações", "max": 12 },
     {
-      "id": "title",
-      "type": "text",
-      "label": "Título",
-      "default": "Quem comprou, recomenda"
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        { "value": "quote", "label": "Uma por vez, em letras grandes" },
+        { "value": "grid", "label": "Lado a lado" }
+      ],
+      "default": "quote"
     },
-    {
-      "id": "reviews",
-      "type": "reviews",
-      "label": "Avaliações",
-      "max": 12
-    },
-    {
-      "id": "visible",
-      "type": "number",
-      "label": "Visíveis por vez",
-      "min": 1,
-      "max": 4,
-      "step": 1,
-      "default": 4
-    }
+    { "id": "visible", "type": "number", "label": "Visíveis por vez", "min": 1, "max": 4, "step": 1, "default": 3, "visible_if": { "layout": "grid" } }
   ]
 }

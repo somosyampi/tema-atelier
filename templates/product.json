@@ -1,20 +1,8 @@
 {
   "sections": [
-    {
-      "id": "main",
-      "type": "product-main"
-    },
-    {
-      "id": "combos",
-      "type": "product-combos"
-    },
-    {
-      "id": "feedback",
-      "type": "product-feedback"
-    },
-    {
-      "id": "related",
-      "type": "product-related"
-    }
+    { "id": "main", "type": "product-main" },
+    { "id": "combos", "type": "product-combos" },
+    { "id": "feedback", "type": "product-feedback" },
+    { "id": "related", "type": "product-related" }
   ]
 }

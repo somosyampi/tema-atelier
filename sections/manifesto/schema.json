@@ -1,0 +1,55 @@
+{
+  "name": "Manifesto",
+  "icon": "text-box",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Manifesto" },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "help": "O trecho em itálico ganha o itálico da fonte dos títulos.",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            { "text": "Acreditamos em " },
+            { "text": "peças que atravessam estações", "italic": true },
+            { "text": ": cortes precisos, matéria-prima honesta e o tempo que o bom acabamento pede. O luxo é " },
+            { "text": "escolher menos, e melhor", "italic": true },
+            { "text": "." }
+          ]
+        }
+      ]
+    },
+    { "id": "signature", "type": "text", "label": "Assinatura", "default": "— O ateliê" },
+    { "id": "cta_label", "type": "text", "label": "Texto do botão", "help": "Vazio, o botão não aparece." },
+    { "id": "cta_link", "type": "url", "label": "Link do botão", "default": "/" },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho do texto",
+      "display": "buttons",
+      "options": [
+        { "value": "m", "label": "Médio" },
+        { "value": "l", "label": "Grande" },
+        { "value": "xl", "label": "Enorme" }
+      ],
+      "default": "l"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "display": "buttons",
+      "options": [
+        { "value": "left", "label": "Esquerda" },
+        { "value": "center", "label": "Centro" }
+      ],
+      "default": "left"
+    },
+    { "id": "background", "type": "color", "label": "Cor de fundo" },
+    { "id": "color", "type": "color", "label": "Cor do texto" },
+    { "id": "emphasis", "type": "color", "label": "Cor do itálico" }
+  ]
+}

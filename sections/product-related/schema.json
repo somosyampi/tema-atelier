@@ -1,16 +1,22 @@
 {
   "name": "Produtos relacionados",
   "icon": "collections-grid",
-  "pages": [
-    "product"
-  ],
+  "pages": ["product"],
   "limit": 1,
   "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Para compor" },
+    { "id": "title", "type": "text", "label": "Título", "default": "Você também pode gostar" },
     {
-      "id": "title",
-      "type": "text",
-      "label": "Título",
-      "default": "Você também pode gostar"
-    }
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "rail", "label": "Faixa que passa de lado" },
+        { "value": "grid", "label": "Grade" }
+      ],
+      "default": "rail"
+    },
+    { "id": "columns", "type": "number", "label": "Peças por linha na grade", "min": 2, "max": 5, "step": 1, "default": 4, "visible_if": { "layout": "grid" } }
   ]
 }

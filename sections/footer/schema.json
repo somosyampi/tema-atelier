@@ -2,74 +2,23 @@
   "name": "Rodapé",
   "icon": "footer",
   "pages": [],
-  "groups": [
-    "footer"
-  ],
+  "groups": ["footer"],
   "static": true,
   "settings": [
-    {
-      "id": "whatsapp",
-      "type": "boolean",
-      "label": "WhatsApp",
-      "group": "Contato",
-      "help": "Os contatos e as redes vêm dos dados da loja.",
-      "default": true
-    },
-    {
-      "id": "phone",
-      "type": "boolean",
-      "label": "Telefone",
-      "group": "Contato",
-      "default": false
-    },
-    {
-      "id": "email",
-      "type": "boolean",
-      "label": "E-mail",
-      "group": "Contato",
-      "default": false
-    },
-    {
-      "id": "facebook",
-      "type": "boolean",
-      "label": "Facebook",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
-      "id": "instagram",
-      "type": "boolean",
-      "label": "Instagram",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
-      "id": "youtube",
-      "type": "boolean",
-      "label": "YouTube",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
-      "id": "pinterest",
-      "type": "boolean",
-      "label": "Pinterest",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
-      "id": "tiktok",
-      "type": "boolean",
-      "label": "TikTok",
-      "group": "Redes sociais",
-      "default": true
-    },
-    {
-      "id": "twitter",
-      "type": "boolean",
-      "label": "X (Twitter)",
-      "group": "Redes sociais",
-      "default": true
-    }
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "group": "Texto", "default": "A casa" },
+    { "id": "statement", "type": "textarea", "label": "Frase da marca", "group": "Texto", "default": "Peças feitas para atravessar estações, com o tempo que o bom acabamento pede.", "help": "Vazio, vale a descrição da loja." },
+    { "id": "wordmark", "type": "boolean", "label": "Nome da loja em letras grandes", "group": "Texto", "default": true },
+    { "id": "categories", "type": "boolean", "label": "Categorias", "group": "Colunas", "default": true },
+    { "id": "service", "type": "boolean", "label": "Páginas de atendimento", "group": "Colunas", "default": true },
+    { "id": "payments", "type": "boolean", "label": "Formas de pagamento", "group": "Colunas", "default": true },
+    { "id": "whatsapp", "type": "boolean", "label": "WhatsApp", "group": "Contato", "help": "Os contatos e as redes vêm dos dados da loja.", "default": true },
+    { "id": "phone", "type": "boolean", "label": "Telefone", "group": "Contato", "default": false },
+    { "id": "email", "type": "boolean", "label": "E-mail", "group": "Contato", "default": true },
+    { "id": "instagram", "type": "boolean", "label": "Instagram", "group": "Redes sociais", "default": true },
+    { "id": "facebook", "type": "boolean", "label": "Facebook", "group": "Redes sociais", "default": true },
+    { "id": "tiktok", "type": "boolean", "label": "TikTok", "group": "Redes sociais", "default": true },
+    { "id": "pinterest", "type": "boolean", "label": "Pinterest", "group": "Redes sociais", "default": true },
+    { "id": "youtube", "type": "boolean", "label": "YouTube", "group": "Redes sociais", "default": true },
+    { "id": "twitter", "type": "boolean", "label": "X (Twitter)", "group": "Redes sociais", "default": true }
   ]
 }

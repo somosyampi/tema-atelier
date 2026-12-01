@@ -1,0 +1,52 @@
+{
+  "name": "Faixa em movimento",
+  "icon": "text-box",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "groups": ["header", "footer"],
+  "settings": [
+    { "id": "items", "type": "textarea", "label": "Frases", "default": "Nova coleção\nAlfaiataria sob medida\nCouro legítimo\nFeito à mão\nEdição limitada", "help": "Uma frase por linha." },
+    { "id": "link", "type": "url", "label": "Link", "help": "Vazio, a faixa não leva a lugar nenhum." },
+    {
+      "id": "separator",
+      "type": "select",
+      "label": "Separador",
+      "display": "buttons",
+      "options": [
+        { "value": "✦", "label": "Estrela" },
+        { "value": "·", "label": "Ponto" },
+        { "value": "—", "label": "Traço" },
+        { "value": "/", "label": "Barra" }
+      ],
+      "default": "✦"
+    },
+    {
+      "id": "font",
+      "type": "select",
+      "label": "Letra",
+      "display": "buttons",
+      "options": [
+        { "value": "heading", "label": "Dos títulos" },
+        { "value": "label", "label": "Dos rótulos" }
+      ],
+      "default": "heading"
+    },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho",
+      "display": "buttons",
+      "options": [
+        { "value": "s", "label": "Pequeno" },
+        { "value": "m", "label": "Médio" },
+        { "value": "l", "label": "Grande" },
+        { "value": "xl", "label": "Enorme" }
+      ],
+      "default": "m"
+    },
+    { "id": "speed", "type": "number", "label": "Duração de uma volta (s)", "min": 10, "max": 120, "step": 5, "default": 40, "help": "Quanto maior, mais devagar. Quem pede menos movimento no sistema vê a faixa parada." },
+    { "id": "reverse", "type": "boolean", "label": "Da esquerda para a direita", "default": false },
+    { "id": "lines", "type": "boolean", "label": "Linhas em cima e embaixo", "default": false },
+    { "id": "background", "type": "color", "label": "Cor de fundo", "help": "Vazio, vale a cor de acento." },
+    { "id": "color", "type": "color", "label": "Cor do texto", "help": "Vazio, vale o texto sobre o acento." }
+  ]
+}

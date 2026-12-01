@@ -1,0 +1,51 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Atendimento" },
+    { "id": "title", "type": "textarea", "label": "Título", "default": "Perguntas\nfrequentes" },
+    { "id": "text", "type": "textarea", "label": "Texto", "default": "Não achou o que procurava? Fale com a gente pelo WhatsApp." },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "max": 20,
+      "fields": [
+        { "id": "question", "type": "text", "label": "Pergunta" },
+        { "id": "answer", "type": "richtext", "label": "Resposta" }
+      ],
+      "default": [
+        {
+          "question": "Qual é o prazo de entrega?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "O prazo aparece no checkout, a partir do seu CEP. As peças feitas sob encomenda levam alguns dias a mais, sempre informados na página do produto." }] }]
+        },
+        {
+          "question": "Posso trocar uma peça?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "Sim. A primeira troca é grátis em até 30 dias após o recebimento, com a peça sem uso e com a etiqueta." }] }]
+        },
+        {
+          "question": "Como cuidar do couro?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "Limpe com um pano seco e macio, hidrate a cada seis meses e guarde longe do sol, dentro do saco de tecido que acompanha a peça." }] }]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [{ "type": "paragraph", "children": [{ "text": "Cartão de crédito em parcelas, Pix com desconto e boleto." }] }]
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "side", "label": "Título ao lado" },
+        { "value": "center", "label": "Centralizado" }
+      ],
+      "default": "side"
+    },
+    { "id": "single", "type": "boolean", "label": "Uma resposta aberta por vez", "default": true },
+    { "id": "open_first", "type": "boolean", "label": "A primeira já aberta", "default": false }
+  ]
+}

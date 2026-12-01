@@ -1,34 +1,36 @@
 {
-  "name": "Banners",
+  "name": "Banners promocionais",
   "icon": "banner",
-  "pages": [
-    "home",
-    "product",
-    "listing",
-    "search",
-    "page"
-  ],
+  "pages": ["home", "product", "listing", "search", "page"],
   "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo" },
+    { "id": "title", "type": "text", "label": "Título" },
+    { "id": "banners", "type": "banners", "label": "Banners", "max": 3 },
     {
-      "id": "banners",
-      "type": "banners",
-      "label": "Banners",
-      "max": 3
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        { "value": "row", "label": "Lado a lado" },
+        { "value": "mosaic", "label": "Mosaico, o primeiro maior" },
+        { "value": "stagger", "label": "Escalonado, em alturas diferentes" }
+      ],
+      "default": "row"
     },
+    { "id": "flip", "type": "boolean", "label": "O maior à direita", "default": false, "visible_if": { "layout": "mosaic" } },
     {
-      "id": "mosaic",
-      "type": "boolean",
-      "label": "Mosaico",
-      "default": false
+      "id": "gap",
+      "type": "select",
+      "label": "Espaço entre os banners",
+      "display": "buttons",
+      "options": [
+        { "value": "none", "label": "Nenhum" },
+        { "value": "small", "label": "Pequeno" },
+        { "value": "large", "label": "Grande" }
+      ],
+      "default": "small"
     },
-    {
-      "id": "flip",
-      "type": "boolean",
-      "label": "Inverter o mosaico",
-      "visible_if": {
-        "mosaic": true
-      },
-      "default": false
-    }
+    { "id": "full", "type": "boolean", "label": "Ocupar a largura toda da tela", "default": false },
+    { "id": "captions", "type": "boolean", "label": "Nome do banner como legenda", "default": false }
   ]
 }

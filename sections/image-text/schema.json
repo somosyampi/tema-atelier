@@ -1,0 +1,50 @@
+{
+  "name": "Imagem com texto",
+  "icon": "text-banners",
+  "pages": ["home", "product", "listing", "search", "page"],
+  "settings": [
+    { "id": "banners", "type": "banners", "label": "Imagens", "max": 2, "group": "Conteúdo", "help": "Com duas, elas ficam em alturas diferentes." },
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "group": "Conteúdo", "default": "O processo" },
+    { "id": "title", "type": "textarea", "label": "Título", "group": "Conteúdo", "default": "Feito à mão,\nponto por ponto", "help": "Cada linha do texto é uma linha do título." },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        { "type": "paragraph", "children": [{ "text": "Cada peça passa pelas mãos de quem conhece o ofício: o corte do couro, a costura e o acabamento levam o tempo que precisam levar." }] }
+      ]
+    },
+    { "id": "cta_label", "type": "text", "label": "Texto do botão", "group": "Conteúdo", "help": "Vazio, o botão não aparece." },
+    { "id": "cta_link", "type": "url", "label": "Link do botão", "group": "Conteúdo", "default": "/" },
+    { "id": "flip", "type": "boolean", "label": "Imagem à direita", "group": "Layout", "default": false },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura da imagem",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "40", "label": "40%" },
+        { "value": "50", "label": "50%" },
+        { "value": "60", "label": "60%" }
+      ],
+      "default": "50"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Texto na altura",
+      "group": "Layout",
+      "display": "buttons",
+      "options": [
+        { "value": "start", "label": "Em cima" },
+        { "value": "center", "label": "No meio" },
+        { "value": "end", "label": "Embaixo" }
+      ],
+      "default": "center"
+    },
+    { "id": "background", "type": "color", "label": "Cor de fundo", "group": "Cores" },
+    { "id": "color", "type": "color", "label": "Cor do texto", "group": "Cores" }
+  ]
+}

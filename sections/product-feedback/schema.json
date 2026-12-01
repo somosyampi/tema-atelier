@@ -1,20 +1,9 @@
 {
   "name": "Avaliações e dúvidas",
   "icon": "comment",
-  "pages": [
-    "product"
-  ],
+  "pages": ["product"],
   "limit": 1,
   "settings": [
-    {
-      "id": "visible",
-      "type": "number",
-      "label": "Avaliações visíveis",
-      "help": "As outras aparecem ao pedir para ver mais.",
-      "min": 1,
-      "max": 12,
-      "step": 1,
-      "default": 4
-    }
+    { "id": "visible", "type": "number", "label": "Avaliações visíveis", "help": "As outras aparecem ao pedir para ver mais.", "min": 1, "max": 12, "step": 1, "default": 4 }
   ]
 }

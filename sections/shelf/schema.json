@@ -1,25 +1,24 @@
 {
   "name": "Vitrine de coleção",
   "icon": "collections-grid",
-  "pages": [
-    "home",
-    "product",
-    "listing",
-    "search",
-    "page"
-  ],
+  "pages": ["home", "product", "listing", "search", "page"],
   "settings": [
+    { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "A coleção" },
+    { "id": "title", "type": "text", "label": "Título", "help": "Vazio, vale o nome da coleção." },
+    { "id": "collection", "type": "collection", "label": "Coleção", "products": 8 },
     {
-      "id": "title",
-      "type": "text",
-      "label": "Título",
-      "help": "Vazio, vale o nome da coleção."
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "options": [
+        { "value": "grid", "label": "Grade" },
+        { "value": "spotlight", "label": "Destaque: a primeira peça maior" },
+        { "value": "rail", "label": "Faixa que passa de lado" }
+      ],
+      "default": "grid"
     },
-    {
-      "id": "collection",
-      "type": "collection",
-      "label": "Coleção",
-      "products": 4
-    }
+    { "id": "columns", "type": "number", "label": "Peças por linha no computador", "min": 2, "max": 5, "step": 1, "default": 4 },
+    { "id": "limit", "type": "number", "label": "Quantas peças mostrar", "min": 2, "max": 8, "step": 1, "default": 8 },
+    { "id": "link_label", "type": "text", "label": "Texto do link para a coleção", "default": "Ver a coleção", "help": "Vazio, o link não aparece." }
   ]
 }

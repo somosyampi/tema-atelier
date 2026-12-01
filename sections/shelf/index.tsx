@@ -1,39 +1,33 @@
-import { ProductGrid } from '@yampi/store-components/product-card'
 import type { CollectionValue } from '@yampi/storefront-core/model'
-import { CARD_LABELS, CARD_SIZES, EXAMPLE_IMAGE, Hint, type Props } from '../../src/shared'
-
-function Example({ title }: { title: string | null }) {
-  return (
-    <section className="section">
-      <header className="section-head">
-        <h2>{title || 'Vitrine de coleção'}</h2>
-      </header>
-      <ul className="grid">
-        {[1, 2, 3, 4].map((id) => (
-          <li key={id} className="card">
-            <span className="card-media">
-              <img className="example" src={EXAMPLE_IMAGE} alt="" />
-            </span>
-            <span className="card-name">Produto da coleção</span>
-          </li>
-        ))}
-      </ul>
-      <Hint>Escolha uma coleção para mostrar os produtos dela.</Hint>
-    </section>
-  )
-}
+import type { CSSProperties } from 'react'
+import { Example, Products, cardOptions } from '../../src/card'
+import { Head, Hint, type Props } from '../../src/shared'
+import Link from '../../src/shims/link'
 
 export default function Shelf({ settings, model, preview }: Props) {
   const collection = settings.collection as CollectionValue | null
-  if (!collection?.products.length) return preview && <Example title={settings.title} />
+  const style = { '--columns': settings.columns } as CSSProperties
+  if (!collection?.products.length)
+    return (
+      preview && (
+        <section className="products" data-layout="grid" style={style}>
+          <Head kicker={settings.kicker} title={settings.title || 'Vitrine de coleção'} />
+          <Example count={settings.columns} />
+          <Hint>Escolha uma coleção para mostrar as peças dela.</Hint>
+        </section>
+      )
+    )
 
   return (
-    <section className="section">
-      <header className="section-head">
-        <h2>{settings.title || collection.name}</h2>
-        <a href={`/${collection.slug}/l`}>Ver a coleção</a>
-      </header>
-      <ProductGrid products={collection.products} sizes={CARD_SIZES} quickBuy={model.settings.quick_buy !== false} labels={CARD_LABELS} />
+    <section className="products" data-layout={settings.layout} style={style}>
+      <Head kicker={settings.kicker} title={settings.title || collection.name}>
+        {settings.link_label && (
+          <Link href={`/colecao/${collection.slug}`} className="link">
+            {settings.link_label}
+          </Link>
+        )}
+      </Head>
+      <Products products={collection.products.slice(0, settings.limit ?? 8)} layout={settings.layout} columns={settings.columns} options={cardOptions(model.settings)} />
     </section>
   )
 }
