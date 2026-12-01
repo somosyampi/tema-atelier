@@ -21,7 +21,11 @@ export default function Categories({ settings, store, preview }: Props) {
   const categories = found.length || !preview ? found : EXAMPLES
   if (!categories.length) return null
   const index = settings.layout === 'index'
-  const sizes = index ? '(min-width: 900px) 22vw, 30vw' : `(min-width: 900px) ${Math.round(92 / settings.columns)}vw, 46vw`
+  const sizes = index
+    ? '(min-width: 900px) 22vw, 30vw'
+    : settings.layout === 'carousel'
+      ? '(min-width: 1200px) 21vw, (min-width: 700px) 27vw, 62vw'
+      : `(min-width: 900px) ${Math.round(92 / settings.columns)}vw, 46vw`
 
   return (
     <section className="categories" data-layout={settings.layout} style={{ '--columns': settings.columns, '--ratio': settings.ratio } as CSSProperties}>

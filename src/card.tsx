@@ -11,8 +11,12 @@ import Link from './shims/link'
 export const CARD_LABELS = { add: 'Adicionar {name} à sacola' }
 export const CARD_SIZES = '(min-width: 1200px) 22vw, (min-width: 700px) 30vw, 46vw'
 
-export type CardOptions = { quickBuy: boolean; hover: boolean }
-export const cardOptions = (settings: Values): CardOptions => ({ quickBuy: settings.quick_buy !== false, hover: settings.card_hover_image !== false })
+export type CardOptions = { quickBuy: boolean; hover: boolean; style: string }
+export const cardOptions = (settings: Values): CardOptions => ({
+  quickBuy: settings.quick_buy !== false,
+  hover: settings.card_hover_image !== false,
+  style: (settings.card_style as string) ?? 'minimal',
+})
 
 type CardProps = { product: CardProduct; options: CardOptions; sizes?: string; eager?: boolean; priority?: boolean; className?: string }
 
@@ -73,7 +77,7 @@ type GridProps = { products: CardProduct[]; options: CardOptions; sizes?: string
 
 export function Grid({ products, options, sizes = CARD_SIZES, eager = 0, big, bigSizes = sizes, className = 'grid' }: GridProps) {
   return (
-    <ul className={className}>
+    <ul className={className} data-card={options.style}>
       {products.map((product, index) => {
         const large = big?.(index) ?? false
         return (

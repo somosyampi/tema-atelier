@@ -11,40 +11,20 @@
       "label": "Alinhamento do título",
       "group": "Topo",
       "display": "buttons",
-      "options": [
-        { "value": "left", "label": "Esquerda" },
-        { "value": "center", "label": "Centro" }
-      ],
+      "options": [{ "value": "left", "label": "Esquerda" }, { "value": "center", "label": "Centro" }],
       "default": "left"
     },
     { "id": "show_breadcrumbs", "type": "boolean", "label": "Trilha de navegação", "group": "Topo", "default": true },
     { "id": "show_count", "type": "boolean", "label": "Quantidade de peças", "group": "Topo", "default": true },
-    {
-      "id": "layout",
-      "type": "select",
-      "label": "Grade",
-      "group": "Produtos",
-      "options": [
-        { "value": "grid", "label": "Regular: todas do mesmo tamanho" },
-        { "value": "editorial", "label": "Editorial: algumas peças maiores" }
-      ],
-      "default": "grid"
-    },
     { "id": "columns", "type": "number", "label": "Peças por linha no computador", "group": "Produtos", "min": 2, "max": 5, "step": 1, "default": 4 },
     { "id": "columns_mobile", "type": "number", "label": "Peças por linha no celular", "group": "Produtos", "min": 1, "max": 2, "step": 1, "default": 2 },
     {
-      "id": "filters",
-      "type": "select",
-      "label": "Filtros",
+      "id": "show_filters",
+      "type": "boolean",
+      "label": "Mostrar os filtros",
       "group": "Filtros",
-      "display": "buttons",
-      "options": [
-        { "value": "drawer", "label": "Num painel" },
-        { "value": "sidebar", "label": "Na lateral" },
-        { "value": "hidden", "label": "Esconder" }
-      ],
-      "default": "drawer",
-      "help": "No celular, os filtros abrem sempre num painel."
+      "default": true,
+      "help": "Onde os filtros aparecem fica nas configurações do tema, em Vitrine e busca."
     },
     { "id": "sort_best_sellers", "type": "boolean", "label": "Mais vendidos", "group": "Ordenações", "default": true },
     { "id": "sort_newest", "type": "boolean", "label": "Novidades", "group": "Ordenações", "default": true },
@@ -52,7 +32,14 @@
     { "id": "sort_lowest_price", "type": "boolean", "label": "Menor preço", "group": "Ordenações", "default": true },
     { "id": "sort_highest_price", "type": "boolean", "label": "Maior preço", "group": "Ordenações", "default": true },
     { "id": "empty_text", "type": "text", "label": "Mensagem", "group": "Sem resultados", "default": "Nenhuma peça encontrada para “{busca}”." },
-    { "id": "show_popular", "type": "boolean", "label": "Sugerir os mais buscados", "group": "Sem resultados", "default": true, "help": "Os termos mais buscados da loja, também na busca curta demais." },
+    {
+      "id": "show_popular",
+      "type": "boolean",
+      "label": "Sugerir os mais buscados",
+      "group": "Sem resultados",
+      "default": true,
+      "help": "Os termos mais buscados da loja, também na busca curta demais."
+    },
     { "id": "popular_title", "type": "text", "label": "Título das sugestões", "group": "Sem resultados", "default": "Os mais buscados" },
     { "id": "short_text", "type": "text", "label": "Mensagem", "group": "Busca curta", "default": "Digite ao menos 2 letras para buscar." }
   ]

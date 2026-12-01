@@ -28,7 +28,7 @@ export default function CollectionSplit({ settings, store, model, preview }: Pro
           </h2>
         )}
         {settings.text && <p className="split-lede">{settings.text}</p>}
-        {products.length > 0 && <Grid products={products} options={{ ...cardOptions(model.settings), quickBuy: false }} sizes="(min-width: 900px) 11vw, 30vw" className="grid split-grid" />}
+        {products.length > 0 && <Grid products={products} options={{ ...cardOptions(model.settings), quickBuy: false, style: 'minimal' }} sizes="(min-width: 900px) 11vw, 30vw" className="grid split-grid" />}
         {settings.cta_label && (
           <Link href={href} className="button">
             {settings.cta_label}

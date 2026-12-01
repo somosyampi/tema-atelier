@@ -9,7 +9,13 @@ const LABELS = { categories: 'Categorias', service: 'Atendimento', contact: 'Con
 
 const cnpj = (digits: string) => digits.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, '$1.$2.$3/$4-$5')
 
-export default function Footer({ settings, store }: Props) {
+// O CSS não mede texto: o nome ocupa a largura do rodapé por uma estimativa da largura média das letras, que cresce em
+// maiúsculas e muda com a largura da fonte.
+const STRETCH: Record<string, number> = { '75%': 0.82, '100%': 1, '125%': 1.18 }
+const wordmarkChars = (name: string, settings: Record<string, unknown>) =>
+  (Math.max(name.length, 5) * (settings.heading_case === 'uppercase' ? 1.44 : 1) * (STRETCH[settings.heading_stretch as string] ?? 1)).toFixed(2)
+
+export default function Footer({ settings, store, model }: Props) {
   const { company } = store
   const profiles = Object.entries(NETWORKS).flatMap(([network, label]) => {
     const url = company.social[`${network}_url`]
@@ -22,7 +28,7 @@ export default function Footer({ settings, store }: Props) {
   const statement = settings.statement || store.description
 
   return (
-    <footer className="footer">
+    <footer className="footer" data-layout={model.settings.footer_layout}>
       <div className="footer-top">
         <div className="footer-about">
           {settings.kicker && <p className="eyebrow">{settings.kicker}</p>}
@@ -89,7 +95,7 @@ export default function Footer({ settings, store }: Props) {
       </div>
 
       {settings.wordmark && (
-        <p className="footer-wordmark" aria-hidden="true" style={{ '--chars': Math.max(store.name.length, 5) } as CSSProperties}>
+        <p className="footer-wordmark" aria-hidden="true" style={{ '--chars': wordmarkChars(store.name, model.settings) } as CSSProperties}>
           {store.name}
         </p>
       )}

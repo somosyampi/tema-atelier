@@ -10,14 +10,16 @@ const CART_LABELS = { open_one: 'Abrir sacola, {count} item', open_other: 'Abrir
 
 export default function Header({ settings, store, model }: Props) {
   const promotions = settings.promotions ? store.promotions : []
+  const globals = model.settings
 
   return (
     <header
       className="header"
-      data-logo={settings.logo_position}
-      data-menu={settings.menu_style}
-      data-actions={settings.actions}
-      data-sticky={settings.sticky || undefined}
+      data-layout={globals.header_layout}
+      data-panel={globals.menu_panel}
+      data-actions={globals.header_actions}
+      data-sticky={globals.header_sticky ? '' : undefined}
+      data-transparent={globals.header_transparent ? '' : undefined}
       data-border={settings.border || undefined}
     >
       <div className="header-bar">

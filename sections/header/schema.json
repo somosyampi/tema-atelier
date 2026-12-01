@@ -5,44 +5,6 @@
   "groups": ["header"],
   "static": true,
   "settings": [
-    {
-      "id": "logo_position",
-      "type": "select",
-      "label": "Logo",
-      "group": "Layout",
-      "display": "buttons",
-      "options": [
-        { "value": "left", "label": "À esquerda" },
-        { "value": "center", "label": "No centro" }
-      ],
-      "default": "left"
-    },
-    {
-      "id": "menu_style",
-      "type": "select",
-      "label": "Menu",
-      "group": "Layout",
-      "options": [
-        { "value": "inline", "label": "Links na barra" },
-        { "value": "drawer", "label": "Gaveta lateral" },
-        { "value": "full", "label": "Tela inteira" }
-      ],
-      "default": "inline",
-      "help": "No celular e no tablet, links na barra viram uma gaveta."
-    },
-    {
-      "id": "actions",
-      "type": "select",
-      "label": "Busca e sacola",
-      "group": "Layout",
-      "display": "buttons",
-      "options": [
-        { "value": "words", "label": "Palavras" },
-        { "value": "icons", "label": "Ícones" }
-      ],
-      "default": "words"
-    },
-    { "id": "sticky", "type": "boolean", "label": "Fixo no topo ao rolar", "group": "Layout", "default": true },
     { "id": "border", "type": "boolean", "label": "Linha embaixo", "group": "Layout", "default": true },
     { "id": "promotions", "type": "boolean", "label": "Promoções no menu", "group": "Menu", "default": true },
     { "id": "pages", "type": "boolean", "label": "Páginas de atendimento no menu", "group": "Menu", "default": true, "help": "Na gaveta e na tela inteira." },

@@ -7,20 +7,42 @@ import { productSchema } from '@yampi/store-components/lib/schema'
 import { ProductView } from '@yampi/store-components/product-view'
 import { Prose } from '@yampi/store-components/prose'
 import { Video } from '@yampi/store-components/video'
-import type { CSSProperties } from 'react'
+import { Fragment, type CSSProperties, type ReactNode } from 'react'
 import type { Props } from '../../src/shared'
 
 const PHOTO_SIZES = '(min-width: 900px) 46vw, 100vw'
 const THUMB = { width: 72, height: 90 }
+const TILE = { width: 640, height: 800 }
 const LABELS = { add: 'Adicionar à sacola' }
 const KIT_LABELS = { add: 'Adicionar kit à sacola' }
 
 export default function ProductMain({ settings, store, model }: Props) {
   if (model.page !== 'product') return null
   const { product, siteUrl } = model
+  const gallery = (model.settings.product_gallery as string) ?? 'side'
+  const panels = [
+    product.description && { id: 'descricao', title: 'Descrição', body: <Prose html={product.description} /> },
+    settings.show_specifications && product.specifications && { id: 'detalhes', title: 'Detalhes', body: <Prose html={product.specifications} /> },
+    settings.show_shipping && {
+      id: 'entrega',
+      title: 'Entrega e trocas',
+      body: (
+        <div className="prose">
+          {settings.shipping_text && <p>{settings.shipping_text}</p>}
+          <ul>
+            {store.pages.map((page) => (
+              <li key={page.slug}>
+                <a href={`/atendimento/${page.slug}`}>{page.name}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ),
+    },
+  ].filter((panel): panel is { id: string; title: string; body: ReactNode } => Boolean(panel))
 
   return (
-    <div className="page product-page" data-gallery={settings.gallery} style={{ '--photo-ratio': settings.photo_ratio } as CSSProperties}>
+    <div className="page product-page" data-gallery={gallery} style={{ '--photo-ratio': settings.photo_ratio } as CSSProperties}>
       <JsonLd
         data={productSchema({
           id: product.id,
@@ -55,34 +77,31 @@ export default function ProductMain({ settings, store, model }: Props) {
         lowStock={settings.low_stock}
         groups={product.groups}
         sizes={PHOTO_SIZES}
-        thumb={THUMB}
+        thumb={gallery === 'grid' ? TILE : THUMB}
         labels={{ add: settings.add_label || LABELS.add }}
       >
         {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={KIT_LABELS} />)}
         {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
-        {product.description && (
-          <Accordion title="Descrição" open={settings.description_open}>
-            <Prose html={product.description} />
-          </Accordion>
-        )}
-        {settings.show_specifications && product.specifications && (
-          <Accordion title="Detalhes">
-            <Prose html={product.specifications} />
-          </Accordion>
-        )}
-        {settings.show_shipping && (
-          <Accordion title="Entrega e trocas">
-            <div className="prose">
-              {settings.shipping_text && <p>{settings.shipping_text}</p>}
-              <ul>
-                {store.pages.map((page) => (
-                  <li key={page.slug}>
-                    <a href={`/atendimento/${page.slug}`}>{page.name}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Accordion>
+        {model.settings.product_info === 'tabs' && panels.length > 1 ? (
+          <div className="info-tabs">
+            {panels.map((panel, index) => (
+              <Fragment key={panel.id}>
+                <input type="radio" name="informacoes" id={`info-${panel.id}`} defaultChecked={index === 0} />
+                <label htmlFor={`info-${panel.id}`}>{panel.title}</label>
+              </Fragment>
+            ))}
+            {panels.map((panel) => (
+              <div key={panel.id} className="info-panel">
+                {panel.body}
+              </div>
+            ))}
+          </div>
+        ) : (
+          panels.map((panel) => (
+            <Accordion key={panel.id} title={panel.title} open={panel.id === 'descricao' && settings.description_open}>
+              {panel.body}
+            </Accordion>
+          ))
         )}
       </ProductView>
     </div>
