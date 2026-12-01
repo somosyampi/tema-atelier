@@ -10,7 +10,7 @@ type Piece = { product: CardProduct; x: number; y: number }
 
 export default function Lookbook({ settings, store, preview }: Props) {
   const [banner] = bannersOf(settings, preview)
-  const pieces = (settings.items as Settings[]).filter((item): item is Piece => item.product)
+  const pieces = (settings.items as Settings[]).filter((item): item is Piece => Boolean(item.product))
   if (!banner) return null
 
   return (

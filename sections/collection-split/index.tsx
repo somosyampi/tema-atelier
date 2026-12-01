@@ -11,7 +11,7 @@ export default function CollectionSplit({ settings, store, model, preview }: Pro
   const href = settings.cta_link ? toRoute(settings.cta_link, store.base_url) : collection ? `/colecao/${collection.slug}` : '/'
   const products = settings.show_products ? (collection?.products ?? []).slice(0, 3) : []
   const style = tokens({ '--block-bg': settings.background, '--block-ink': settings.color })
-  if (!banner && !settings.title) return null
+  if (!banner && !settings.title && !settings.text && !products.length) return null
 
   return (
     <section className="split" data-flip={settings.flip || undefined} data-ratio={settings.ratio} style={style as CSSProperties}>
