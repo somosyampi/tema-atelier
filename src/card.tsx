@@ -27,7 +27,7 @@ export function Card({ product, options, sizes = CARD_SIZES, eager = false, prio
       <Link href={`/produto/${product.slug}`} className="card-link">
         <span className="card-media" data-alt={options.hover && second ? '' : undefined}>
           {first && <Image src={first.url} alt="" fill sizes={sizes} loading={eager ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} />}
-          {options.hover && second && <Image className="card-alt" src={second.url} alt="" fill sizes={sizes} />}
+          {options.hover && second && <Image className="card-alt" src={second.url} alt="" fill sizes={sizes} loading="lazy" />}
           {off > 0 && <span className="card-tag">−{off}%</span>}
           <Flags flags={product.flags?.data} />
         </span>
