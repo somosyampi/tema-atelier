@@ -2923,26 +2923,27 @@ body:has(.header[data-menu='full'] .menu:popover-open) :is(main, yampi-section:n
   box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 22%, transparent);
 }
 
+/* Escondida com display, e não opacidade: senão a etiqueta perto da borda alarga a página e o celular afasta o zoom. */
 .look-tip {
   position: absolute;
   bottom: calc(100% + 10px);
   left: 50%;
+  display: none;
   padding: 8px 12px;
   background: var(--bg);
   color: var(--ink);
   font-size: 12px;
   white-space: nowrap;
-  opacity: 0;
-  translate: -50% 4px;
+  translate: -50% 0;
   pointer-events: none;
-  transition:
-    opacity 0.25s,
-    translate 0.25s;
 }
 
 .look-dots a:hover .look-tip {
-  opacity: 1;
-  translate: -50% 0;
+  display: block;
+}
+
+.lookbook {
+  overflow-x: clip;
 }
 
 .look-copy {
