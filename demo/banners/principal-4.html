@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" />
+  <title>Principal 4: guia de presentes</title>
+  <link rel="stylesheet" href="banner.css" />
+  <style>
+    :root {
+      --ouro: #8a6a3c;
+    }
+
+    .foto img {
+      object-position: 0% 50%;
+      filter: saturate(0.95) contrast(1.05) brightness(1.02);
+    }
+
+    .eyebrow {
+      color: var(--ouro);
+    }
+
+    .regua {
+      width: 72px;
+      height: 2px;
+      background: var(--ouro);
+    }
+
+    .detalhe {
+      color: var(--muted);
+    }
+
+    @media (orientation: landscape) {
+      .foto {
+        top: 0;
+        left: 0;
+        width: 1500px;
+        height: 100%;
+        -webkit-mask-image: linear-gradient(90deg, #000 62%, transparent 96%);
+        mask-image: linear-gradient(90deg, #000 62%, transparent 96%);
+      }
+
+      .texto {
+        top: 0;
+        bottom: 0;
+        left: 1260px;
+        right: var(--safe);
+        gap: 36px;
+      }
+
+      h1 {
+        font-size: 150px;
+      }
+
+      .apoio {
+        max-width: 640px;
+      }
+
+      .detalhe {
+        left: 1260px;
+        bottom: 64px;
+      }
+    }
+
+    @media (orientation: portrait) {
+      .foto {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 680px;
+        -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
+        mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
+      }
+
+      .foto img {
+        object-position: 8% 50%;
+      }
+
+      .texto {
+        top: 640px;
+        bottom: 0;
+        left: var(--safe);
+        right: var(--safe);
+        gap: 26px;
+      }
+
+      h1 {
+        font-size: 132px;
+      }
+
+      .detalhe {
+        right: var(--safe);
+        top: 56px;
+      }
+
+      .regua {
+        display: none;
+      }
+    }
+  </style>
+  <body>
+    <main class="banner">
+      <div class="foto"><img src="fotos/8170b926.jpg" alt="" /></div>
+      <div class="texto">
+        <span class="regua"></span>
+        <p class="eyebrow">Guia de presentes · Natal</p>
+        <h1 class="serif">Presentes<br /><em>que ficam</em></h1>
+        <p class="apoio">Peças para guardar por muitos anos, em embalagem de presente e com cartão escrito à mão.</p>
+        <p class="cta">Ver o guia</p>
+      </div>
+      <p class="legenda detalhe">Escolhas a partir de R$ 189</p>
+    </main>
+  </body>
+</html>

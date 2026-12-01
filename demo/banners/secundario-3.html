@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" />
+  <title>Secundário 3: bagagem de mão</title>
+  <link rel="stylesheet" href="banner.css" />
+  <style>
+    .foto img {
+      object-position: 50% 60%;
+      filter: saturate(0.8) contrast(1.06) brightness(0.95);
+    }
+
+    h1 {
+      color: var(--ink);
+    }
+
+    @media (orientation: landscape) {
+      .foto {
+        top: 0;
+        right: 0;
+        width: 1300px;
+        height: 100%;
+      }
+
+      .texto {
+        top: 0;
+        bottom: 0;
+        left: var(--safe);
+        width: 760px;
+        gap: 30px;
+      }
+
+      h1 {
+        font-size: 128px;
+      }
+
+      .apoio {
+        max-width: 640px;
+      }
+    }
+
+    @media (orientation: portrait) {
+      .foto {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 600px;
+      }
+
+      .texto {
+        top: 600px;
+        bottom: 0;
+        left: 100px;
+        right: 100px;
+        gap: 28px;
+      }
+
+      h1 {
+        font-size: 132px;
+      }
+
+      .eyebrow {
+        font-size: 32px;
+      }
+
+      .apoio {
+        font-size: 44px;
+      }
+    }
+  </style>
+  <body class="preto">
+    <main class="banner">
+      <div class="foto"><img src="fotos/3e413e9e.jpg" alt="" /></div>
+      <div class="texto">
+        <p class="eyebrow">Para a viagem</p>
+        <h1 class="serif">Bagagem<br /><em>de mão</em></h1>
+        <p class="apoio">Bolsas de viagem em couro, com alça de ombro removível.</p>
+        <p class="cta">Ver bagagem</p>
+      </div>
+    </main>
+  </body>
+</html>
