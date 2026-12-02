@@ -1003,6 +1003,7 @@ body:has(.header[data-panel='full'] .menu:popover-open) :is(main, yampi-section:
   height: auto;
   margin: 0;
   padding: 0;
+  overflow: visible;
   border: 0;
   background: var(--bg);
   color: var(--ink);
