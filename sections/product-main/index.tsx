@@ -6,6 +6,7 @@ import { plain } from '@yampi/store-components/lib/format'
 import { productSchema } from '@yampi/store-components/lib/schema'
 import { ProductView } from '@yampi/store-components/product-view'
 import { Prose } from '@yampi/store-components/prose'
+import { SpendTiers } from '@yampi/store-components/spend-tiers'
 import { Video } from '@yampi/store-components/video'
 import { Fragment, type CSSProperties, type ReactNode } from 'react'
 import type { Props } from '../../src/shared'
@@ -90,6 +91,7 @@ export default function ProductMain({ settings, store, model }: Props) {
           ...(settings.cashback_from_text && { cashbackFrom: cashbackText(settings.cashback_from_text) }),
         }}
       >
+        {settings.show_spend && product.spend && <SpendTiers tiers={product.spend} labels={{ ...(settings.spend_title && { title: settings.spend_title }), note: settings.spend_note }} />}
         {settings.show_kits && product.kits.map((kit) => <KitOffer key={kit.id} kit={kit} labels={settings.kits_title ? { ...KIT_LABELS, eyebrow: settings.kits_title } : KIT_LABELS} />)}
         {settings.show_video && product.video && <Video url={product.video} title={`Vídeo de ${product.name}`} sizes={PHOTO_SIZES} />}
         {model.settings.product_info === 'tabs' && panels.length > 1 ? (

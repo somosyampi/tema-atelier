@@ -4561,6 +4561,24 @@ button.gallery-main:enabled {
   font-weight: 500;
 }
 
+.spend-tiers {
+  margin-bottom: 28px;
+}
+
+.spend-tiers-note {
+  margin-top: 6px;
+}
+
+.spend-tiers ul {
+  margin-top: 12px;
+}
+
+.spend-tiers li {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+
 [data-tiers='cards'] .tiers ul {
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
 }
