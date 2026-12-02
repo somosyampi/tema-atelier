@@ -24,8 +24,27 @@
       "label": "Mostrar os filtros",
       "group": "Filtros",
       "default": true,
-      "help": "Onde os filtros aparecem fica nas configurações do tema, em Vitrine e busca."
+      "help": "Os filtros vêm do cadastro dos produtos da loja: a marca, as categorias e os filtros de cada produto, como cor e acabamento. Onde eles aparecem fica nas configurações do tema, em Vitrine e busca."
     },
+    {
+      "id": "filters_open",
+      "type": "select",
+      "label": "Grupos abertos",
+      "group": "Filtros",
+      "options": [
+        { "value": "all", "label": "Todos" },
+        { "value": "3", "label": "Os 3 primeiros" },
+        { "value": "2", "label": "Os 2 primeiros" },
+        { "value": "1", "label": "O primeiro" },
+        { "value": "0", "label": "Nenhum" }
+      ],
+      "default": "all",
+      "help": "Os outros grupos começam fechados. No topo, no computador, cada grupo é um menu.",
+      "visible_if": { "show_filters": true }
+    },
+    { "id": "filters_exclusive", "type": "boolean", "label": "Um grupo aberto por vez", "group": "Filtros", "default": false, "help": "Abrir um grupo fecha o que estava aberto.", "visible_if": { "show_filters": true } },
+    { "id": "filter_brands", "type": "boolean", "label": "Filtro de marca", "group": "Filtros", "default": true, "visible_if": { "show_filters": true } },
+    { "id": "filter_categories", "type": "boolean", "label": "Filtro de categorias", "group": "Filtros", "default": true, "visible_if": { "show_filters": true } },
     { "id": "sort_best_sellers", "type": "boolean", "label": "Mais vendidos", "group": "Ordenações", "default": true },
     { "id": "sort_newest", "type": "boolean", "label": "Novidades", "group": "Ordenações", "default": true },
     { "id": "sort_rating", "type": "boolean", "label": "Melhor avaliação", "group": "Ordenações", "default": true },

@@ -83,7 +83,10 @@ type Props = { store: Store; listing: ListingPage; settings: Settings; globals: 
 export function ListingView({ store, listing, settings, globals, empty, children }: Props) {
   const { state, base, extra, total, pages, products, facets: all } = listing
   const href = (next: ListingState) => listingHref(base, next, extra)
-  const facets = settings.show_filters === false ? [] : all
+  const facets =
+    settings.show_filters === false
+      ? []
+      : all.filter(({ param }) => (settings.filter_brands || !param.startsWith('brand')) && (settings.filter_categories || !param.startsWith('categor')))
   const mode = (globals.listing_filters as string) ?? 'drawer'
   const filtering = Object.values(state.filters ?? {}).flat().length
   const found = listing.context === 'category' ? findCategory(store.categories, listing.slug) : null
@@ -147,7 +150,16 @@ export function ListingView({ store, listing, settings, globals, empty, children
       )}
 
       <div className="listing-body">
-        <Filters facets={facets} state={state} base={base} extra={extra} total={total} labels={FILTER_LABELS} />
+        <Filters
+          facets={facets}
+          state={state}
+          base={base}
+          extra={extra}
+          total={total}
+          open={settings.filters_open === 'all' ? undefined : Number(settings.filters_open)}
+          exclusive={settings.filters_exclusive}
+          labels={FILTER_LABELS}
+        />
 
         <div className="listing-results">
           {products.length > 0 ? (
