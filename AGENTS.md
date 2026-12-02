@@ -53,6 +53,34 @@ arquivo, como trabalhar no tema.
 11. **Movimento é opcional.** Toda animação respeita `prefers-reduced-motion`, e as que dependem da rolagem
     seguem também a configuração `motion`.
 
+## Estilo do tema
+
+- **Segmento:** moda autoral, alfaiataria, couro e acessórios de luxo: marcas pequenas, de coleção e de corte.
+- **Tom:** editorial e monocromático, de revista de moda: foto grande, muito branco e quase nenhum ornamento. Os
+  textos são curtos e falam de tempo, corte e acabamento ("O essencial, sob medida", "o caimento de quem não tem
+  pressa"), com o vocabulário do ateliê: peça, coleção, estação, sacola.
+- **Tipografia:** DM Serif Display nos títulos, serifa de alto contraste em tamanho de capa (até 150px no banner)
+  e linha cheia (100%); Archivo no texto, uma grotesca de largura variável, que nos rótulos sai larga
+  (`--label-stretch`), em 11px maiúsculos e espaçados. A Italiana, fina e alta, é a dos títulos do Preto.
+- **Cores:** preto e branco: `--bg` branco, `--ink` e `--accent` em #111, `--surface` e `--muted` em cinza.
+  Até a promoção é preta (`--sale`); só `--save` tem um verde discreto. O aviso e o rodapé são pretos.
+- **Formas e ritmo:** canto reto em tudo (`--radius` 0), botão retangular em maiúsculas espaçadas, linhas finas.
+  Página de até 1440px, com margem lateral própria (`--side`) e seções altas, de 72 a 144px. A vitrine usa a
+  grade editorial, com algumas peças maiores no ritmo da página; o card é mínimo, com a foto inteira em 3:4.
+- **Variações:** cabeçalho em linha, empilhado ou mínimo, com as ações em palavras ou ícones; sacola lateral,
+  central ou flutuante; rodapé editorial, centralizado ou em colunas; card mínimo, sobre a foto ou de catálogo
+  (numerado); galeria ao lado, embaixo ou em grade; filtros num painel, na lateral ou no topo; banner principal
+  dividido, inteiro ou em moldura; categorias em índice de nomes grandes, grade ou carrossel; banners lado a
+  lado, em mosaico ou escalonados.
+- **Presets:** Branco (o padrão), Preto (Italiana em maiúsculas, rótulos extralargos, cabeçalho empilhado e
+  transparente, card sobre a foto e grade regular) e Off-white (creme e caramelo, Archivo estreita, negrito e em
+  maiúsculas nos títulos, botão arredondado, cantos de 8px, mais ar e card de catálogo).
+- **Fotos:** editoriais, em luz natural e lateral: peça no cabide ou no manequim, tecido, costura e couro de
+  perto, still life em tons de terra, a cidade como cenário. Corpo só sem rosto identificável; nada de logo.
+- **Evite:** cor no Branco (nem na promoção), canto arredondado, selo colorido, sombra, foto de banco de imagem
+  com fundo branco chapado nos banners, linguagem de liquidação e grade em que tudo tem o mesmo peso na página
+  inicial.
+
 ## Antes de dar por pronto
 
 - `npm run build`: valida o contrato e compila.
