@@ -3918,10 +3918,8 @@ footer .perks {
     margin-left: auto;
   }
 
-  .filter-bar .filters-clear {
-    color: var(--muted);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+  .filter-bar .filters-selected {
+    margin: 0;
   }
 }
 
