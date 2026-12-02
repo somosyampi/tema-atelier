@@ -1003,6 +1003,7 @@ body:has(.header[data-panel='full'] .menu:popover-open) :is(main, yampi-section:
   height: auto;
   margin: 0;
   padding: 0;
+  overflow: visible;
   border: 0;
   background: var(--bg);
   color: var(--ink);
@@ -3917,10 +3918,8 @@ footer .perks {
     margin-left: auto;
   }
 
-  .filter-bar .filters-clear {
-    color: var(--muted);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+  .filter-bar .filters-selected {
+    margin: 0;
   }
 }
 
@@ -4426,6 +4425,10 @@ button.gallery-main:enabled {
   color: var(--save);
 }
 
+.cashback-from {
+  color: var(--muted);
+}
+
 .stock-low {
   color: var(--ink);
 }
@@ -4558,6 +4561,37 @@ button.gallery-main:enabled {
   font-weight: 500;
 }
 
+.spend-tiers {
+  margin-bottom: 28px;
+}
+
+.spend-tiers-note {
+  margin-top: 6px;
+}
+
+.spend-tiers ul {
+  margin-top: 12px;
+}
+
+.spend-tiers li {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+
+[data-tiers='cards'] .tiers ul {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+[data-tiers='cards'] .tiers button {
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  height: 100%;
+  padding: 16px 10px;
+  text-align: center;
+}
+
 .customizations {
   margin: 28px 0 0;
   padding: 0;
@@ -4640,7 +4674,7 @@ button.gallery-main:enabled {
     background: var(--bg);
   }
 
-  .buy + * {
+  .buy + yampi-slot > :first-child {
     margin-top: 32px;
   }
 
@@ -4737,6 +4771,26 @@ button.gallery-main:enabled {
 
 .kit .button {
   width: 100%;
+}
+
+[data-kits='boxed'] .kit {
+  padding: clamp(20px, 2.4vw, 28px);
+  border-top: 0;
+  background: var(--surface);
+}
+
+[data-kits='boxed'] .kit .pick-media {
+  background: var(--bg);
+}
+
+[data-kits='boxed'] .kit .button-ghost {
+  --button: inherit;
+  --button-text: inherit;
+  --fill: var(--button-fill);
+}
+
+[data-kits='boxed'] .kit .button-ghost:hover {
+  --fill: calc(1 - var(--button-fill));
 }
 
 .accordion {
@@ -4899,6 +4953,16 @@ button.gallery-main:enabled {
 
 .combo + .combo {
   margin-top: 16px;
+}
+
+[data-combos='plain'] .combo {
+  padding: clamp(24px, 3vw, 36px) 0;
+  border-block: 1px solid var(--line);
+  background: none;
+}
+
+[data-combos='plain'] .combo-media {
+  background: var(--surface);
 }
 
 .combo-items {

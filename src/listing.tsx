@@ -1,8 +1,8 @@
 import { Crumbs } from '@yampi/store-components/crumbs'
-import { FILTERS_ID, FILTERS_LABELS, Filters } from '@yampi/store-components/filters'
+import { FILTERS_ID, FILTERS_LABELS, FilterBar, Filters } from '@yampi/store-components/filters'
 import { prose } from '@yampi/store-components/lib/format'
 import { fill, plural } from '@yampi/store-components/lib/labels'
-import { SORTS, listingHref, toggleFilter, type Facet, type ListingState, type Sort } from '@yampi/store-components/lib/routes'
+import { SORTS, listingHref, type ListingState, type Sort } from '@yampi/store-components/lib/routes'
 import type { Category } from '@yampi/store-components/lib/types'
 import type { ListingPage, Store } from '@yampi/storefront-core/model'
 import type { Values } from '@yampi/storefront-core/theme'
@@ -40,38 +40,6 @@ function findCategory(categories: Category[], slug: string) {
   return null
 }
 
-function FilterBar({ facets, state, href }: { facets: Facet[]; state: ListingState; href: (next: ListingState) => string }) {
-  const chosen = (group: Facet) => group.options.filter((option) => state.filters?.[group.param]?.includes(option.value)).length
-  return (
-    <nav className="filter-bar" aria-label={FILTER_LABELS.filters}>
-      {facets.map((group) => (
-        <details key={group.param + group.label} className="filter-drop" name="filtros-no-topo">
-          <summary>
-            {group.label}
-            {chosen(group) > 0 && <span className="filters-count">{chosen(group)}</span>}
-          </summary>
-          <ul>
-            {group.options.map((option) => (
-              <li key={option.value}>
-                <Link href={href(toggleFilter(state, group.param, option.value))} rel="nofollow" aria-current={state.filters?.[group.param]?.includes(option.value) ? 'true' : undefined}>
-                  {option.color ? <span className="swatch" style={{ background: option.color }} /> : <span className="check" />}
-                  {option.label}
-                  {option.count !== undefined && <span className="note">{option.count}</span>}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </details>
-      ))}
-      {Object.values(state.filters ?? {}).flat().length > 0 && (
-        <Link href={href({ sort_by: state.sort_by, page: 1 })} rel="nofollow" className="filters-clear">
-          {FILTER_LABELS.clearFilters}
-        </Link>
-      )}
-    </nav>
-  )
-}
-
 export function pageList(page: number, pages: number) {
   if (pages <= 7) return Array.from({ length: pages }, (_, index) => index + 1)
   const near = [page - 1, page, page + 1].filter((value) => value > 1 && value < pages)
@@ -83,7 +51,10 @@ type Props = { store: Store; listing: ListingPage; settings: Settings; globals: 
 export function ListingView({ store, listing, settings, globals, empty, children }: Props) {
   const { state, base, extra, total, pages, products, facets: all } = listing
   const href = (next: ListingState) => listingHref(base, next, extra)
-  const facets = settings.show_filters === false ? [] : all
+  const facets =
+    settings.show_filters === false
+      ? []
+      : all.filter(({ param }) => (settings.filter_brands || !param.startsWith('brand')) && (settings.filter_categories || !param.startsWith('categor')))
   const mode = (globals.listing_filters as string) ?? 'drawer'
   const filtering = Object.values(state.filters ?? {}).flat().length
   const found = listing.context === 'category' ? findCategory(store.categories, listing.slug) : null
@@ -128,7 +99,7 @@ export function ListingView({ store, listing, settings, globals, empty, children
               {filtering > 0 && <span className="filters-count">{filtering}</span>}
             </button>
           )}
-          {mode === 'top' && facets.length > 0 && <FilterBar facets={facets} state={state} href={href} />}
+          {mode === 'top' && <FilterBar facets={facets} state={state} base={base} extra={extra} labels={FILTER_LABELS} />}
           {sorts.length > 1 && (
             <details className="sort">
               <summary>
@@ -147,7 +118,16 @@ export function ListingView({ store, listing, settings, globals, empty, children
       )}
 
       <div className="listing-body">
-        <Filters facets={facets} state={state} base={base} extra={extra} total={total} labels={FILTER_LABELS} />
+        <Filters
+          facets={facets}
+          state={state}
+          base={base}
+          extra={extra}
+          total={total}
+          open={settings.filters_open === 'all' ? undefined : Number(settings.filters_open)}
+          exclusive={settings.filters_exclusive}
+          labels={FILTER_LABELS}
+        />
 
         <div className="listing-results">
           {products.length > 0 ? (

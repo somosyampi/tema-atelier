@@ -11,6 +11,22 @@
     { "id": "search_title", "type": "text", "label": "Título da busca", "group": "Busca", "default": "O que você procura?" },
     { "id": "search_placeholder", "type": "text", "label": "Texto do campo", "group": "Busca", "default": "Bolsas, couro, sapatos…" },
     { "id": "search_complete", "type": "boolean", "label": "Sugestões enquanto digita", "group": "Busca", "default": true },
-    { "id": "search_popular", "type": "boolean", "label": "Mais buscados ao clicar no campo", "group": "Busca", "default": true }
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao clicar no campo",
+      "group": "Busca",
+      "default": true,
+      "help": "Os termos que os clientes mais buscam na loja. Eles vêm das buscas feitas nela: numa loja nova, a lista começa vazia."
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "placeholder": "Blazer de linho\nBolsa de couro",
+      "help": "Um termo por linha. Aparecem ao clicar no campo, antes dos mais buscados."
+    },
+    { "id": "search_top_title", "type": "text", "label": "Título das sugestões", "group": "Busca", "default": "Mais buscados", "help": "O título da lista que abre ao clicar no campo." }
   ]
 }

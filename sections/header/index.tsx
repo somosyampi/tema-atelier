@@ -1,7 +1,7 @@
 import { CartButton } from '@yampi/store-components/cart'
 import { CloseIcon, MenuIcon, SearchIcon } from '@yampi/store-components/icons'
 import { SearchBox } from '@yampi/store-components/search'
-import type { Props } from '../../src/shared'
+import { lines, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'
 
@@ -93,7 +93,9 @@ export default function Header({ settings, store, model }: Props) {
             storeId={store.id}
             complete={settings.search_complete !== false}
             popular={settings.search_popular !== false}
-            labels={settings.search_placeholder ? { placeholder: settings.search_placeholder } : undefined}
+            terms={lines(settings.search_terms)}
+            panel="busca"
+            labels={{ ...(settings.search_placeholder && { placeholder: settings.search_placeholder }), ...(settings.search_top_title && { top: settings.search_top_title }) }}
           />
           <button className="icon-button search-close" popoverTarget="busca" popoverTargetAction="hide" aria-label={LABELS.closeSearch}>
             <CloseIcon />
