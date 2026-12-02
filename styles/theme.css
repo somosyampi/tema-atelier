@@ -4656,7 +4656,7 @@ button.gallery-main:enabled {
     background: var(--bg);
   }
 
-  .buy + * {
+  .buy + yampi-slot > :first-child {
     margin-top: 32px;
   }
 
