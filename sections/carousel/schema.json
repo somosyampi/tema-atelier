@@ -1,7 +1,7 @@
 {
   "name": "Carrossel de imagens",
   "icon": "banner",
-  "pages": ["home", "product", "listing", "search", "page"],
+  "pages": ["home", "product", "listing", "search", "page", "landing"],
   "settings": [
     { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Editorial" },
     { "id": "title", "type": "text", "label": "Título", "default": "Cenas da coleção" },
