@@ -1,6 +1,6 @@
 {
   "name": "Atelier",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "model": 2,
   "hosts": {
     "frame": [
@@ -23,14 +23,10 @@
       "Leve no celular: fontes do próprio tema e JavaScript só onde precisa"
     ],
     "changes": [
-      "Busca com termos sugeridos pela loja antes dos mais buscados, e o título dessa lista editável",
-      "Ao abrir a busca, o campo já recebe o cursor, e a lista de sugestões aparece inteira",
-      "Filtros com quantos grupos começam abertos, um aberto por vez e marca e categorias ligáveis; no topo, a barra mostra os filtros escolhidos",
-      "Cashback no produto em percentual, em reais ou automático, com texto editável e aviso do valor mínimo",
-      "Desconto pelo valor da compra no produto, com título e nota editáveis",
-      "Desconto progressivo, kits e compre junto com título e estilo próprios",
-      "Correção: um termo de busca com $ mudava o título da página de resultados",
-      "Correção: no celular, o bloco depois da barra de compra ficava colado nas opções do produto"
+      "Landing pages: a página de venda de um produto, com a compra que leva direto ao checkout ou abre o sacola",
+      "Seções da landing page: compra, contagem regressiva, pessoas na loja, compre junto, avaliações, garantias, perguntas frequentes e imagem e texto",
+      "As seções banners promocionais, carrossel de imagens, imagem com texto, manifesto e faixa em movimento, entre outras, também nas landing pages",
+      "As outras páginas da loja não mudam"
     ],
     "demo": "https://tema-atelier.yampi-store.com",
     "images": [
