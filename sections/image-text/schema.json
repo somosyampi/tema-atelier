@@ -1,7 +1,7 @@
 {
   "name": "Imagem com texto",
   "icon": "text-banners",
-  "pages": ["home", "product", "listing", "search", "page"],
+  "pages": ["home", "product", "listing", "search", "page", "landing"],
   "settings": [
     { "id": "banners", "type": "banners", "label": "Imagens", "max": 2, "group": "Conteúdo", "help": "Com duas, elas ficam em alturas diferentes." },
     { "id": "kicker", "type": "text", "label": "Sobretítulo", "group": "Conteúdo", "default": "O processo" },

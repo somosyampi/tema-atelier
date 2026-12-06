@@ -1,7 +1,7 @@
 {
   "name": "Depoimentos",
   "icon": "stars",
-  "pages": ["home", "product", "listing", "search", "page"],
+  "pages": ["home", "product", "listing", "search", "page", "landing"],
   "settings": [
     { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Quem veste" },
     { "id": "title", "type": "text", "label": "Título", "default": "Palavras de quem comprou" },

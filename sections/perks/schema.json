@@ -1,7 +1,7 @@
 {
   "name": "Benefícios",
   "icon": "medal",
-  "pages": ["home", "product", "listing", "search", "page"],
+  "pages": ["home", "product", "listing", "search", "page", "landing"],
   "groups": ["footer"],
   "settings": [
     {

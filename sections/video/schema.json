@@ -1,7 +1,7 @@
 {
   "name": "Vídeo",
   "icon": "youtube",
-  "pages": ["home", "product", "listing", "search", "page"],
+  "pages": ["home", "product", "listing", "search", "page", "landing"],
   "settings": [
     { "id": "kicker", "type": "text", "label": "Sobretítulo", "default": "Bastidores" },
     { "id": "title", "type": "text", "label": "Título", "default": "Dentro do ateliê" },

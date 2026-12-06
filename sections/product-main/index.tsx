@@ -11,11 +11,11 @@ import { Video } from '@yampi/store-components/video'
 import { Fragment, type CSSProperties, type ReactNode } from 'react'
 import type { Props } from '../../src/shared'
 
-const PHOTO_SIZES = '(min-width: 900px) 46vw, 100vw'
-const THUMB = { width: 72, height: 90 }
-const TILE = { width: 640, height: 800 }
+export const PHOTO_SIZES = '(min-width: 900px) 46vw, 100vw'
+export const THUMB = { width: 72, height: 90 }
+export const TILE = { width: 640, height: 800 }
 const LABELS = { add: 'Adicionar à sacola' }
-const KIT_LABELS = { add: 'Adicionar kit à sacola' }
+export const KIT_LABELS = { add: 'Adicionar kit à sacola' }
 
 const cashbackText = (text: string) => text.replaceAll('{percentual}', '{percent}%').replaceAll('{valor}', '{value}').replaceAll('{minimo}', '{min}')
 

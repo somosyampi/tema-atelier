@@ -1,7 +1,7 @@
 {
   "name": "Faixa em movimento",
   "icon": "text-box",
-  "pages": ["home", "product", "listing", "search", "page"],
+  "pages": ["home", "product", "listing", "search", "page", "landing"],
   "groups": ["header", "footer"],
   "settings": [
     { "id": "items", "type": "textarea", "label": "Frases", "default": "Nova coleção\nPeças atemporais\nCortes precisos\nEssenciais da estação", "help": "Uma frase por linha." },
