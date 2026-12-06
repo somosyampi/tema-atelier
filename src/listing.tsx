@@ -66,7 +66,7 @@ export function ListingView({ store, listing, settings, globals, empty, children
   const style = { '--columns': settings.columns, '--columns-mobile': settings.columns_mobile } as CSSProperties
 
   return (
-    <div className="page listing" data-align={settings.title_align} data-filters={mode} data-layout={editorial ? 'editorial' : 'regular'} style={style}>
+    <div data-yampi-listing="" className="page listing" data-align={settings.title_align} data-filters={mode} data-layout={editorial ? 'editorial' : 'regular'} style={style}>
       <header className="listing-head">
         {settings.show_breadcrumbs && <Crumbs trail={found?.parent ? [{ name: found.parent.name, href: `/${found.parent.slug}` }] : []} current={listing.title} siteUrl={listing.siteUrl} />}
         <h1>{listing.title}</h1>
