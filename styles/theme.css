@@ -5718,3 +5718,112 @@ yampi-section:not(:first-child) .landing-countdown {
     opacity: 0.45;
   }
 }
+
+:root:has(main[data-width='full']) {
+  --max: 100vw;
+}
+
+main[data-width='full'] .prose {
+  max-width: 72ch;
+}
+
+@media (min-width: 900px) {
+  main[data-width='full'] .product {
+    grid-template-columns: minmax(0, 1.4fr) minmax(360px, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  main[data-width='full'] [data-yampi-listing] .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1600px) {
+  main[data-width='full'] [data-yampi-listing] .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1900px) {
+  main[data-width='full'] [data-yampi-listing] .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+main[data-width='full'] .banners {
+  max-width: none;
+  padding-inline: 0;
+}
+
+main[data-width='full'] .banners .section-head {
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.info-description {
+  margin: 8px 0 28px;
+}
+
+.info-description .prose {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.care-label {
+  margin-bottom: 28px;
+  padding: 22px 24px 18px;
+  border: 1px solid var(--ink);
+  outline: 1px dashed var(--ink);
+  outline-offset: -6px;
+  background: var(--surface);
+}
+
+.care-label-title {
+  margin-bottom: 12px;
+  font: 500 calc(var(--label-size) * 1px) / 1.4 var(--label-font);
+  font-stretch: var(--label-stretch);
+  letter-spacing: calc(var(--label-tracking) * 0.01em);
+  text-align: center;
+  text-transform: var(--label-case);
+}
+
+.specs {
+  margin: 0;
+  font-size: 14px;
+}
+
+.specs div {
+  display: grid;
+  grid-template-columns: minmax(96px, 40%) minmax(0, 1fr);
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+
+.care-label .specs div {
+  border-top: 1px dotted var(--ink);
+}
+
+.specs dt {
+  align-self: center;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.specs dd {
+  margin: 0;
+}
+
+.specs-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.accordion .specs {
+  margin-bottom: 24px;
+}
