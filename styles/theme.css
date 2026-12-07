@@ -5761,3 +5761,69 @@ main[data-width='full'] .banners .section-head {
   margin-inline: auto;
   padding-inline: var(--gutter);
 }
+
+.info-description {
+  margin: 8px 0 28px;
+}
+
+.info-description .prose {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.care-label {
+  margin-bottom: 28px;
+  padding: 22px 24px 18px;
+  border: 1px solid var(--ink);
+  outline: 1px dashed var(--ink);
+  outline-offset: -6px;
+  background: var(--surface);
+}
+
+.care-label-title {
+  margin-bottom: 12px;
+  font: 500 calc(var(--label-size) * 1px) / 1.4 var(--label-font);
+  font-stretch: var(--label-stretch);
+  letter-spacing: calc(var(--label-tracking) * 0.01em);
+  text-align: center;
+  text-transform: var(--label-case);
+}
+
+.specs {
+  margin: 0;
+  font-size: 14px;
+}
+
+.specs div {
+  display: grid;
+  grid-template-columns: minmax(96px, 40%) minmax(0, 1fr);
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+
+.care-label .specs div {
+  border-top: 1px dotted var(--ink);
+}
+
+.specs dt {
+  align-self: center;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.specs dd {
+  margin: 0;
+}
+
+.specs-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.accordion .specs {
+  margin-bottom: 24px;
+}

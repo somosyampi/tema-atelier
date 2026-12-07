@@ -130,6 +130,7 @@
       "help": "Em destaque: num bloco na cor de superfície, com o botão cheio.",
       "visible_if": { "show_kits": true }
     },
+    { "id": "info_layout", "type": "select", "label": "Descrição e detalhes", "group": "Conteúdo", "default": "label", "display": "buttons", "options": [{ "value": "label", "label": "Etiqueta" }, { "value": "panels", "label": "Abas ou sanfonas" }], "help": "Etiqueta: a descrição aberta e a ficha técnica numa etiqueta de costura. Abas ou sanfonas: como em Informações do produto, nas configurações." },
     { "id": "show_video", "type": "boolean", "label": "Vídeo do produto", "group": "Conteúdo", "default": true },
     { "id": "description_open", "type": "boolean", "label": "Descrição aberta", "group": "Conteúdo", "default": true },
     { "id": "show_specifications", "type": "boolean", "label": "Detalhes", "group": "Conteúdo", "default": true },
