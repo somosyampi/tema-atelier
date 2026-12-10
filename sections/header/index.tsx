@@ -29,7 +29,7 @@ export default function Header({ settings, store, model }: Props) {
         </button>
 
         <Link href="/" className="logo">
-          {store.logo_url ? <Image src={store.logo_url} alt={store.name} fill sizes="320px" loading="eager" /> : store.name}
+          {store.logo_url ? <Image src={store.logo_url} alt={store.name} fill sizes="320px" loading="eager" /> : <span className="logo-text">{store.name}</span>}
         </Link>
 
         <nav id="menu" popover="auto" className="menu" aria-label={LABELS.menu}>

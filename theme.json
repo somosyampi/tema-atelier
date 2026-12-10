@@ -1,6 +1,6 @@
 {
   "name": "Atelier",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "model": 2,
   "hosts": {
     "frame": [
@@ -50,16 +50,35 @@
       "estilos-prontos"
     ],
     "changes": [
-      "O catálogo de temas mostra os segmentos e os recursos do tema, para quem procura um tema filtrar por eles"
+      "O nome da loja em texto fica na coluna dele e quebra em até duas linhas no cabeçalho, sem encostar nos ícones",
+      "Capturas do catálogo refeitas com o novo nome da loja de demonstração"
     ],
     "demo": "https://tema-atelier.yampi-store.com",
     "images": [
-      { "src": "catalogo/inicio-computador.webp", "alt": "Página inicial no computador, no estilo Branco, com o banner dividido entre título e foto" },
-      { "src": "catalogo/inicio-celular.webp", "alt": "Página inicial no celular, no estilo Preto, com o cabeçalho transparente sobre o banner" },
-      { "src": "catalogo/produto-computador.webp", "alt": "Página de produto no computador, no estilo Preto, com as informações em abas" },
-      { "src": "catalogo/produto-celular.webp", "alt": "Página de produto no celular, no estilo Branco, com o botão de compra fixo" },
-      { "src": "catalogo/categoria-computador.webp", "alt": "Categoria Bolsas no computador, no estilo Off-white, com os cards de catálogo" },
-      { "src": "catalogo/categoria-celular.webp", "alt": "Categoria Bolsas no celular, no estilo Branco" }
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, no estilo Branco, com o banner dividido entre título e foto"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, no estilo Preto, com o cabeçalho transparente sobre o banner"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, no estilo Preto, com as informações em abas"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, no estilo Branco, com o botão de compra fixo"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, no estilo Off-white, com os cards de catálogo"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, no estilo Branco"
+      }
     ]
   }
 }
