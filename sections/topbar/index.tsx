@@ -1,4 +1,4 @@
-import { TopBar } from '@yampi/store-components/topbar'
+import { TopBar } from '@useyampi/store-components/topbar'
 import type { Props } from '../../src/shared'
 
 export default function Topbar({ settings, store }: Props) {

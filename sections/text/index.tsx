@@ -1,4 +1,4 @@
-import { RichText } from '@yampi/store-components/rich-text'
+import { RichText } from '@useyampi/store-components/rich-text'
 import type { CSSProperties } from 'react'
 import { Action, Lines, tokens, type Props } from '../../src/shared'
 

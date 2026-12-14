@@ -1,5 +1,5 @@
-import { toRoute } from '@yampi/store-components/lib/routes'
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import { toRoute } from '@useyampi/store-components/lib/routes'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import type { CSSProperties } from 'react'
 import { Grid, cardOptions } from '../../src/card'
 import { Art, Lines, bannersOf, tokens, type Props } from '../../src/shared'
