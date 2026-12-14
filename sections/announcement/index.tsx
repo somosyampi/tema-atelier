@@ -1,5 +1,5 @@
-import { Notice } from '@yampi/store-components/topbar'
-import type { Store } from '@yampi/storefront-core/model'
+import { Notice } from '@useyampi/store-components/topbar'
+import type { Store } from '@useyampi/storefront-core/model'
 import type { Props } from '../../src/shared'
 
 function payment({ payment_methods }: Store) {

@@ -1,4 +1,4 @@
-import { fill } from '@yampi/store-components/lib/labels'
+import { fill } from '@useyampi/store-components/lib/labels'
 import { useId, type CSSProperties } from 'react'
 import { Action, Art, Lines, bannersOf, tokens, type Props } from '../../src/shared'
 
